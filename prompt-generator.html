@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prompt Generator for Teachers — Free AI Prompt Builder | TeachPrepAI</title>
+<meta name="description" content="Free prompt generator for teachers: pick a task, add your subject and topic, and get a ready-to-paste prompt for lesson plans, quizzes, grading and emails.">
+<meta property="og:title" content="Prompt Generator for Teachers — Free AI Prompt Builder | TeachPrepAI">
+<meta property="og:description" content="Free prompt generator for teachers: pick a task, add your subject and topic, and get a ready-to-paste prompt for lesson plans, quizzes, grading and emails.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://teachprepai.site/prompt-generator.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Prompt Generator for Teachers — Free AI Prompt Builder | TeachPrepAI">
+<meta name="twitter:description" content="Free prompt generator for teachers: pick a task, add your subject and topic, and get a ready-to-paste prompt for lesson plans, quizzes, grading and emails.">
+<style>
+:root{--bg:#F7F8F4;--surface:#FFFFFF;--surface2:#EFF3EC;--ink:#101613;--muted:#51645A;--line:#DFE6DC;--accent:#0B6E5A;--accent-deep:#084C3E;--accent-soft:#DFF0E9}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.wrap{max-width:820px;margin:0 auto;padding:24px 18px 60px}
+a{color:var(--accent-deep);font-weight:600}
+header{text-align:center;padding:28px 0 8px}
+header .brand{font-size:22px;font-weight:800;color:var(--accent-deep);text-decoration:none}
+.topnav{margin-top:10px;font-size:15px}
+.topnav a{margin:0 8px;text-decoration:none}
+.topnav a:hover{text-decoration:underline}
+h1{font-size:32px;line-height:1.25;margin:18px 0 10px}
+.sub{color:var(--muted);max-width:640px;margin:0 auto}
+.note{background:var(--accent-soft);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:22px 0}
+h2{margin:34px 0 12px;font-size:22px;color:var(--accent-deep)}
+.tool{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;margin:22px 0}
+.field{margin-bottom:16px}
+.field label{display:block;font-weight:700;margin-bottom:6px}
+.field .hint{font-weight:400;color:var(--muted);font-size:13px;margin-top:4px}
+.field input,.field select,.field textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff;color:var(--ink)}
+.field textarea{resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 18px}
+.chip{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:7px 13px;font:inherit;font-size:14px;cursor:pointer;color:var(--accent-deep);font-weight:600}
+.chip:hover{background:var(--accent-soft)}
+.genbtn{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:13px 22px;cursor:pointer;font-weight:700;font-size:16px;width:100%}
+.genbtn:hover{background:var(--accent-deep)}
+.outwrap{margin-top:20px;display:none}
+.outwrap label{display:block;font-weight:700;margin-bottom:6px}
+#output{width:100%;padding:14px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:15px;line-height:1.55;background:var(--surface2);color:var(--ink);resize:vertical}
+.outbtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.copy{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:10px 18px;cursor:pointer;font-weight:600;font:inherit}
+.again{background:#fff;color:var(--accent-deep);border:1px solid var(--accent);border-radius:8px;padding:10px 18px;cursor:pointer;font-weight:600;font:inherit}
+.warn{color:#9A3412;font-size:14px;margin-top:6px;display:none}
+ol.steps{padding-left:22px}
+ol.steps li{margin-bottom:6px}
+footer{margin-top:40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:16px}
+@media(max-width:640px){.row{grid-template-columns:1fr}h1{font-size:27px}.tool{padding:16px}}
+</style>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.png">
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="index.html">TeachPrepAI</a>
+<nav class="topnav"><a href="index.html">Home</a> · <a href="prompt-pack.html">Free Prompt Pack</a> · <a href="prompt-generator.html">Prompt Generator</a></nav>
+<h1>Prompt Generator for Teachers</h1>
+<p class="sub">Tell it what you need, and this free builder writes you a ready-to-paste prompt for ChatGPT, Claude or any AI chatbot — with the class context, structure and output format already built in. No sign-up, nothing leaves your browser.</p></header>
+
+<div class="note"><b>Stay safe:</b> never paste student names or identifiable student work into a free chatbot account — check your school's policy first. The prompts below remind the AI of this too.</div>
+
+<div class="tool">
+  <div class="field">
+    <label>Try an example</label>
+    <div class="chips">
+      <button type="button" class="chip" data-ex="lesson">Lesson plan: Photosynthesis, Year 8</button>
+      <button type="button" class="chip" data-ex="quiz">Quiz: Fractions, Grade 5</button>
+      <button type="button" class="chip" data-ex="email">Parent email: school trip</button>
+      <button type="button" class="chip" data-ex="rubric">Rubric: persuasive essay, Grade 9</button>
+    </div>
+  </div>
+
+  <form id="genForm">
+    <div class="field">
+      <label for="task">What do you need?</label>
+      <select id="task" required>
+        <option value="lesson">Lesson Plan</option>
+        <option value="quiz">Quiz / MCQ Generator</option>
+        <option value="feedback">Grading Feedback</option>
+        <option value="worksheet">Worksheet</option>
+        <option value="email">Parent Email</option>
+        <option value="rubric">Rubric</option>
+        <option value="diff">Differentiation (make it easier / harder)</option>
+        <option value="report">Report Card Comments</option>
+        <option value="activity">Classroom Activity</option>
+        <option value="notes">Study Notes Summary</option>
+      </select>
+    </div>
+    <div class="row">
+      <div class="field">
+        <label for="subject">Subject</label>
+        <input id="subject" type="text" placeholder="e.g. Science, Maths, English…" autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="grade">Class / grade level</label>
+        <select id="grade">
+          <option value="Kindergarten / Reception">Kindergarten / Reception</option>
+          <option value="Grade / Year 1">Grade / Year 1</option>
+          <option value="Grade / Year 2">Grade / Year 2</option>
+          <option value="Grade / Year 3">Grade / Year 3</option>
+          <option value="Grade / Year 4">Grade / Year 4</option>
+          <option value="Grade / Year 5" selected>Grade / Year 5</option>
+          <option value="Grade / Year 6">Grade / Year 6</option>
+          <option value="Grade / Year 7">Grade / Year 7</option>
+          <option value="Grade / Year 8">Grade / Year 8</option>
+          <option value="Grade / Year 9">Grade / Year 9</option>
+          <option value="Grade / Year 10">Grade / Year 10</option>
+          <option value="Grade / Year 11">Grade / Year 11</option>
+          <option value="Grade / Year 12">Grade / Year 12</option>
+          <option value="Mixed levels">Mixed levels</option>
+        </select>
+      </div>
+    </div>
+    <div class="field">
+      <label for="topic">Topic</label>
+      <input id="topic" type="text" placeholder="e.g. Photosynthesis, adding fractions, the water cycle…" autocomplete="off">
+      <p class="warn" id="topicWarn">Please add a topic — the prompt needs one to be useful.</p>
+    </div>
+    <div class="field">
+      <label for="details">Extra details <span style="font-weight:400;color:var(--muted)">(optional)</span></label>
+      <textarea id="details" rows="3" placeholder="e.g. 10 questions, medium difficulty, friendly tone, 45-minute lesson, Common Core / GCSE / Australian Curriculum…"></textarea>
+      <p class="hint">Number of questions, difficulty, tone, length or curriculum — anything specific goes here and is added to your prompt word for word.</p>
+    </div>
+    <button type="submit" class="genbtn">Generate my prompt</button>
+  </form>
+
+  <div class="outwrap" id="outwrap">
+    <label for="output">Your ready-to-paste prompt</label>
+    <textarea id="output" rows="14" readonly></textarea>
+    <div class="outbtns">
+      <button type="button" class="copy" id="copyBtn">Copy prompt</button>
+      <button type="button" class="again" id="againBtn">Tweak the details ↑</button>
+    </div>
+    <p class="hint" style="color:var(--muted);font-size:13px">Paste it into ChatGPT, Claude or your school's AI tool, then review and adapt the output for your class before you use it.</p>
+  </div>
+</div>
+
+<h2>How it works</h2>
+<ol class="steps">
+  <li><b>Pick the job</b> — lesson plan, quiz, feedback, worksheet and more.</li>
+  <li><b>Add your context</b> — subject, class level and topic. This is the part most prompts miss, and it is what makes the AI's answer actually fit your class.</li>
+  <li><b>Copy and paste</b> — the builder adds a clear role, the task, an output format and classroom-safe constraints, so you get a structured answer instead of a generic one.</li>
+</ol>
+
+<h2>Want ready-made prompts instead?</h2>
+<p>Our <a href="prompt-pack.html">free Starter Pack of 25 copy-paste prompts for teachers</a> covers lesson planning, grading, parent emails, differentiation and admin — no form to fill in.</p>
+
+<footer><p>Free from TeachPrepAI — AI tools for teachers in the USA, UK and Australia. Prompts are a starting point: always review, edit and adapt the output for your own class before you use it.</p>
+<p><a href="index.html">← Back to TeachPrepAI home</a> · <a href="prompt-pack.html">Free Prompt Pack</a> · <a href="about.html">About</a> · <a href="privacy-policy.html">Privacy Policy</a></p></footer>
+</div>
+
+<script>
+(function(){
+  var form = document.getElementById('genForm');
+  var outwrap = document.getElementById('outwrap');
+  var output = document.getElementById('output');
+  var topicWarn = document.getElementById('topicWarn');
+
+  var TASKS = {
+    lesson: {
+      task: function(c){ return "Create a complete, ready-to-teach lesson plan on \u201C" + c.topic + "\u201D for a " + c.grade + (c.subject ? " " + c.subject : "") + " class."; },
+      format: [
+        "Learning objectives: 2\u20133 specific, measurable objectives students will achieve by the end of the lesson.",
+        "Materials needed: a short list of everything to prepare in advance.",
+        "Starter / hook (5\u201310 minutes): an engaging opening that links to what students already know.",
+        "Main teaching input: the key ideas, explained step by step.",
+        "Guided practice: an activity you do together as a class, with example questions to ask.",
+        "Independent activity: a task students complete on their own or in pairs, with timings for each part of the lesson.",
+        "Differentiation: one support scaffold for struggling learners and one stretch challenge for advanced learners.",
+        "Exit ticket / plenary (5 minutes): 3 quick questions that check the objectives were met.",
+        "Homework: one short, meaningful follow-up task."
+      ]
+    },
+    quiz: {
+      task: function(c){ return "Create a quiz on \u201C" + c.topic + "\u201D for " + c.grade + (c.subject ? " " + c.subject : "") + " students."; },
+      format: [
+        "Write multiple-choice questions (10 if I have not asked for a different number), each with 4 options (A\u2013D) and exactly one correct answer.",
+        "Make the wrong options plausible \u2014 based on common student misconceptions, not silly distractors.",
+        "Mix recall questions with questions that require applying the idea to a new example.",
+        "Order the questions from easiest to hardest.",
+        "Put the answer key at the very end, with a one-line explanation for each correct answer."
+      ]
+    },
+    feedback: {
+      task: function(c){ return "Give constructive written feedback on a piece of student work about \u201C" + c.topic + "\u201D from a " + c.grade + (c.subject ? " " + c.subject : "") + " student. The student's work is pasted at the end of this prompt \u2014 it contains no student name, and you must not invent one."; },
+      format: [
+        "Start with 3 specific strengths, each pointing to something the student actually did in the work (quote or refer to it \u2014 no generic praise).",
+        "Then give 2 specific improvements, each with a short example of how the student could do it better.",
+        "End with one clear next step the student can act on in their next piece of work.",
+        "Keep the tone warm and encouraging, and the language suitable for the student's age.",
+        "",
+        "[Paste the student's work here \u2014 remove the student's name first]"
+      ]
+    },
+    worksheet: {
+      task: function(c){ return "Create a printable worksheet on \u201C" + c.topic + "\u201D for " + c.grade + (c.subject ? " " + c.subject : "") + " students."; },
+      format: [
+        "Start with a name/date line and 2\u20133 lines of clear instructions written for the students.",
+        "Section A: short recall questions. Section B: questions that apply the idea. Section C: one challenge question for fast finishers.",
+        "Use a mix of question types (short answer, fill in the blank, matching or labelling) and leave writing space after each question.",
+        "Put a full answer key in a clearly separated section at the very end, marked \u2018Teacher answer key \u2014 remove before printing\u2019."
+      ]
+    },
+    email: {
+      task: function(c){ return "Draft a professional email to the parents/carers of my " + c.grade + (c.subject ? " " + c.subject : "") + " class about: " + c.topic + "."; },
+      format: [
+        "Give the email a clear, specific subject line.",
+        "Open warmly in one line, then state the key facts plainly: what is happening, the important dates or times, and anything students need to bring or do.",
+        "Say clearly what parents need to do, and by when.",
+        "Close politely, signed simply as the class teacher \u2014 do not invent a teacher's name, a school name or any other detail.",
+        "Keep the whole email under 200 words, friendly and jargon-free. If any detail is missing, leave a [bracketed placeholder] instead of inventing it."
+      ]
+    },
+    rubric: {
+      task: function(c){ return "Create an assessment rubric for a " + c.grade + (c.subject ? " " + c.subject : "") + " assignment on \u201C" + c.topic + "\u201D."; },
+      format: [
+        "Present the rubric as a table.",
+        "Use 4 achievement levels as the columns: Excellent, Good, Developing, Beginning.",
+        "Use these criteria as the rows: content and understanding, organisation, accuracy, and presentation/effort (adapt them if the assignment clearly calls for different criteria).",
+        "Write one clear sentence in each cell describing what that level looks like, in language a student can understand.",
+        "After the table, add one sentence explaining how you would use the rubric to give feedback."
+      ]
+    },
+    diff: {
+      task: function(c){ return "Adapt learning material on \u201C" + c.topic + "\u201D for a " + c.grade + (c.subject ? " " + c.subject : "") + " class so it works at three levels. The material is pasted at the end of this prompt (or, if none is pasted, work from the topic)."; },
+      format: [
+        "Version 1 \u2014 Below level: simpler vocabulary, shorter sentences, the same key facts, plus one support scaffold (a word bank, sentence starters or a partially completed example).",
+        "Version 2 \u2014 At level: the standard version for the class.",
+        "Version 3 \u2014 Above level: richer vocabulary and one extension question that requires deeper thinking.",
+        "Keep the key facts identical in all three versions, and label each version clearly.",
+        "",
+        "[Paste your text or material here \u2014 or delete this line to work from the topic alone]"
+      ]
+    },
+    report: {
+      task: function(c){ return "Write report card comments for a " + c.grade + (c.subject ? " " + c.subject : "") + " student, focused on: " + c.topic + "."; },
+      format: [
+        "Write 3 versions of the comment: (1) positive and celebratory, (2) honest and constructive, (3) worded for a face-to-face parent meeting.",
+        "Keep each version under 60 words.",
+        "Be specific about the skill or behaviour \u2014 avoid generic phrases like \u2018works well\u2019 with nothing behind them.",
+        "Refer to the student as \u2018the student\u2019 throughout \u2014 do not invent a name or gender."
+      ]
+    },
+    activity: {
+      task: function(c){ return "Design an engaging classroom activity on \u201C" + c.topic + "\u201D for a " + c.grade + (c.subject ? " " + c.subject : "") + " class."; },
+      format: [
+        "Aim: one sentence on what students will learn or practise.",
+        "Time needed and grouping (individual, pairs or groups) stated up front.",
+        "Materials: only things a normal classroom already has, wherever possible.",
+        "Step-by-step instructions written so a substitute teacher could run the activity.",
+        "A quick way to check understanding at the end, and one early-finisher extension."
+      ]
+    },
+    notes: {
+      task: function(c){ return "Turn the material pasted at the end of this prompt into clear study notes on \u201C" + c.topic + "\u201D for a " + c.grade + (c.subject ? " " + c.subject : "") + " student."; },
+      format: [
+        "Organise the notes under short headings, with the key ideas as bullet points.",
+        "Define every key term in one simple sentence the first time it appears.",
+        "Add one memorable example or analogy for the hardest idea.",
+        "End with 5 self-test questions (answers upside-down style at the very end, after a clear separator).",
+        "Use only information from the pasted material \u2014 do not add facts that are not in it.",
+        "",
+        "[Paste the text, lesson content or rough notes here]"
+      ]
+    }
+  };
+
+  function buildPrompt(){
+    var taskKey = document.getElementById('task').value;
+    var subject = document.getElementById('subject').value.trim();
+    var grade = document.getElementById('grade').value;
+    var topic = document.getElementById('topic').value.trim();
+    var details = document.getElementById('details').value.trim();
+
+    if(!topic){
+      topicWarn.style.display = 'block';
+      document.getElementById('topic').focus();
+      return null;
+    }
+    topicWarn.style.display = 'none';
+
+    var c = { subject: subject, grade: grade, topic: topic };
+    var t = TASKS[taskKey];
+
+    var role;
+    if(grade === 'Mixed levels'){
+      role = "You are an experienced teacher of mixed-ability classes" + (subject ? ", specialising in " + subject : "") + ". You write practical classroom resources that real teachers can use with minimal editing.";
+    } else {
+      role = "You are an experienced " + grade + (subject ? " " + subject : "") + " teacher. You write practical classroom resources that real teachers can use with minimal editing.";
+    }
+
+    var lines = [];
+    lines.push(role);
+    lines.push("");
+    lines.push("Task: " + t.task(c));
+    lines.push("");
+    lines.push("Context:");
+    if(subject) lines.push("- Subject: " + subject);
+    lines.push("- Class / grade level: " + grade);
+    lines.push("- Topic: " + topic);
+    lines.push("");
+    lines.push("Please structure your answer like this:");
+    t.format.forEach(function(f){ lines.push(f === "" ? "" : "- " + f); });
+    if(details){
+      lines.push("");
+      lines.push("Additional requirements from me: " + details);
+    }
+    lines.push("");
+    lines.push("Rules:");
+    lines.push("- Use clear, age-appropriate language for " + (grade === 'Mixed levels' ? "a mixed-ability class" : grade + " students") + ".");
+    lines.push("- Never ask for, or invent, students' names or personal information.");
+    lines.push("- If something essential is missing, state your assumption in one line at the top instead of asking me questions.");
+
+    return lines.join("\n");
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var p = buildPrompt();
+    if(p === null) return;
+    output.value = p;
+    outwrap.style.display = 'block';
+    outwrap.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var btn = this;
+    function done(){
+      btn.textContent = 'Copied \u2713';
+      setTimeout(function(){ btn.textContent = 'Copy prompt'; }, 1600);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(output.value).then(done, function(){
+        output.select(); document.execCommand('copy'); done();
+      });
+    } else {
+      output.select(); document.execCommand('copy'); done();
+    }
+  });
+
+  document.getElementById('againBtn').addEventListener('click', function(){
+    form.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    document.getElementById('topic').focus();
+  });
+
+  var EXAMPLES = {
+    lesson: { task: 'lesson', subject: 'Science', grade: 'Grade / Year 8', topic: 'Photosynthesis', details: '45-minute lesson, include a simple practical demonstration' },
+    quiz: { task: 'quiz', subject: 'Maths', grade: 'Grade / Year 5', topic: 'Adding and subtracting fractions', details: '10 questions, medium difficulty' },
+    email: { task: 'email', subject: '', grade: 'Grade / Year 6', topic: 'Our class trip to the science museum next Friday \u2014 what students need to bring and the permission slip deadline', details: 'Friendly tone, trip is next Friday, permission slips due by Wednesday' },
+    rubric: { task: 'rubric', subject: 'English', grade: 'Grade / Year 9', topic: 'Persuasive essay writing', details: '' }
+  };
+
+  Array.prototype.forEach.call(document.querySelectorAll('.chip'), function(chip){
+    chip.addEventListener('click', function(){
+      var ex = EXAMPLES[chip.getAttribute('data-ex')];
+      if(!ex) return;
+      document.getElementById('task').value = ex.task;
+      document.getElementById('subject').value = ex.subject;
+      document.getElementById('grade').value = ex.grade;
+      document.getElementById('topic').value = ex.topic;
+      document.getElementById('details').value = ex.details;
+      var p = buildPrompt();
+      if(p !== null){
+        output.value = p;
+        outwrap.style.display = 'block';
+        outwrap.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
