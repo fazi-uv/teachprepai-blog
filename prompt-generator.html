@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Teacher AI — Free Prompt Builder for Teachers | TeachPrepAI</title>
-<meta name="description" content="Teacher AI is a free prompt builder for teachers: pick a task, add your subject and topic, and get a ready-to-paste prompt for lesson plans, quizzes, grading and emails.">
-<meta property="og:title" content="Teacher AI — Free Prompt Builder for Teachers | TeachPrepAI">
-<meta property="og:description" content="Teacher AI is a free prompt builder for teachers: pick a task, add your subject and topic, and get a ready-to-paste prompt for lesson plans, quizzes, grading and emails.">
+<title>Teacher AI — Free Tool for Lesson Plans, Quizzes & Worksheets | TeachPrepAI</title>
+<meta name="description" content="Teacher AI is a free tool for teachers: pick a task, add your subject and topic, and create lesson plans, quizzes, feedback and emails in seconds.">
+<meta property="og:title" content="Teacher AI — Free Tool for Lesson Plans, Quizzes & Worksheets | TeachPrepAI">
+<meta property="og:description" content="Teacher AI is a free tool for teachers: pick a task, add your subject and topic, and create lesson plans, quizzes, feedback and emails in seconds.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://teachprepai.site/prompt-generator.html">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Teacher AI — Free Prompt Builder for Teachers | TeachPrepAI">
-<meta name="twitter:description" content="Teacher AI is a free prompt builder for teachers: pick a task, add your subject and topic, and get a ready-to-paste prompt for lesson plans, quizzes, grading and emails.">
+<meta name="twitter:title" content="Teacher AI — Free Tool for Lesson Plans, Quizzes & Worksheets | TeachPrepAI">
+<meta name="twitter:description" content="Teacher AI is a free tool for teachers: pick a task, add your subject and topic, and create lesson plans, quizzes, feedback and emails in seconds.">
 <style>
 :root{--bg:#F7F8F4;--surface:#FFFFFF;--surface2:#EFF3EC;--ink:#101613;--muted:#51645A;--line:#DFE6DC;--accent:#0B6E5A;--accent-deep:#084C3E;--accent-soft:#DFF0E9}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
@@ -60,9 +60,9 @@ footer{margin-top:40px;color:var(--muted);font-size:14px;border-top:1px solid va
 <header><a class="brand" href="index.html">TeachPrepAI</a>
 <nav class="topnav"><a href="index.html">Home</a> · <a href="prompt-pack.html">Free Prompt Pack</a> · <a href="prompt-generator.html">Teacher AI</a></nav>
 <h1>Teacher AI</h1>
-<p class="sub">Tell it what you need, and this free builder writes you a ready-to-paste prompt for ChatGPT, Claude or any AI chatbot — with the class context, structure and output format already built in. No sign-up, nothing leaves your browser.</p></header>
+<p class="sub">Tell it what you need, and this free tool writes you a ready-to-paste set of instructions for ChatGPT, Claude or any AI chatbot — with the class context, structure and output format already built in. No sign-up, nothing leaves your browser.</p></header>
 
-<div class="note"><b>Stay safe:</b> never paste student names or identifiable student work into a free chatbot account — check your school's policy first. The prompts below remind the AI of this too.</div>
+<div class="note"><b>Stay safe:</b> never paste student names or identifiable student work into a free chatbot account — check your school's policy first. Everything you create here reminds the AI of this too.</div>
 
 <div class="tool">
   <div class="field">
@@ -119,21 +119,21 @@ footer{margin-top:40px;color:var(--muted);font-size:14px;border-top:1px solid va
     <div class="field">
       <label for="topic">Topic</label>
       <input id="topic" type="text" placeholder="e.g. Photosynthesis, adding fractions, the water cycle…" autocomplete="off">
-      <p class="warn" id="topicWarn">Please add a topic — the prompt needs one to be useful.</p>
+      <p class="warn" id="topicWarn">Please add a topic — your resource needs one to be useful.</p>
     </div>
     <div class="field">
       <label for="details">Extra details <span style="font-weight:400;color:var(--muted)">(optional)</span></label>
       <textarea id="details" rows="3" placeholder="e.g. 10 questions, medium difficulty, friendly tone, 45-minute lesson, Common Core / GCSE / Australian Curriculum…"></textarea>
-      <p class="hint">Number of questions, difficulty, tone, length or curriculum — anything specific goes here and is added to your prompt word for word.</p>
+      <p class="hint">Number of questions, difficulty, tone, length or curriculum — anything specific goes here and is added to your resource word for word.</p>
     </div>
-    <button type="submit" class="genbtn">Create My Prompt</button>
+    <button type="submit" class="genbtn">Make My Resource</button>
   </form>
 
   <div class="outwrap" id="outwrap">
-    <label for="output">Your ready-to-paste prompt</label>
+    <label for="output">Your Resource</label>
     <textarea id="output" rows="14" readonly></textarea>
     <div class="outbtns">
-      <button type="button" class="copy" id="copyBtn">Copy prompt</button>
+      <button type="button" class="copy" id="copyBtn">Copy My Resource</button>
       <button type="button" class="again" id="againBtn">Tweak the details ↑</button>
     </div>
     <p class="hint" style="color:var(--muted);font-size:13px">Paste it into ChatGPT, Claude or your school's AI tool, then review and adapt the output for your class before you use it.</p>
@@ -143,14 +143,14 @@ footer{margin-top:40px;color:var(--muted);font-size:14px;border-top:1px solid va
 <h2>How it works</h2>
 <ol class="steps">
   <li><b>Pick the job</b> — lesson plan, quiz, feedback, worksheet and more.</li>
-  <li><b>Add your context</b> — subject, class level and topic. This is the part most prompts miss, and it is what makes the AI's answer actually fit your class.</li>
+  <li><b>Add your context</b> — subject, class level and topic. This is the part most people miss, and it is what makes the AI's answer actually fit your class.</li>
   <li><b>Copy and paste</b> — the builder adds a clear role, the task, an output format and classroom-safe constraints, so you get a structured answer instead of a generic one.</li>
 </ol>
 
-<h2>Want ready-made prompts instead?</h2>
-<p>Our <a href="prompt-pack.html">free Starter Pack of 25 copy-paste prompts for teachers</a> covers lesson planning, grading, parent emails, differentiation and admin — no form to fill in.</p>
+<h2>Want ready-made resources instead?</h2>
+<p>Our <a href="prompt-pack.html">free Starter Pack of 25 copy-paste templates for teachers</a> covers lesson planning, grading, parent emails, differentiation and admin — no form to fill in.</p>
 
-<footer><p>Free from TeachPrepAI — AI tools for teachers in the USA, UK and Australia. Prompts are a starting point: always review, edit and adapt the output for your own class before you use it.</p>
+<footer><p>Free from TeachPrepAI — AI tools for teachers in the USA, UK and Australia. AI output is a starting point: always review, edit and adapt it for your own class before you use it.</p>
 <p><a href="index.html">← Back to TeachPrepAI home</a> · <a href="prompt-pack.html">Free Prompt Pack</a> · <a href="about.html">About</a> · <a href="privacy-policy.html">Privacy Policy</a></p></footer>
 </div>
 
@@ -187,7 +187,7 @@ footer{margin-top:40px;color:var(--muted);font-size:14px;border-top:1px solid va
       ]
     },
     feedback: {
-      task: function(c){ return "Give constructive written feedback on a piece of student work about \u201C" + c.topic + "\u201D from a " + c.grade + (c.subject ? " " + c.subject : "") + " student. The student's work is pasted at the end of this prompt \u2014 it contains no student name, and you must not invent one."; },
+      task: function(c){ return "Give constructive written feedback on a piece of student work about \u201C" + c.topic + "\u201D from a " + c.grade + (c.subject ? " " + c.subject : "") + " student. The student's work is pasted at the end of this message \u2014 it contains no student name, and you must not invent one."; },
       format: [
         "Start with 3 specific strengths, each pointing to something the student actually did in the work (quote or refer to it \u2014 no generic praise).",
         "Then give 2 specific improvements, each with a short example of how the student could do it better.",
@@ -227,7 +227,7 @@ footer{margin-top:40px;color:var(--muted);font-size:14px;border-top:1px solid va
       ]
     },
     diff: {
-      task: function(c){ return "Adapt learning material on \u201C" + c.topic + "\u201D for a " + c.grade + (c.subject ? " " + c.subject : "") + " class so it works at three levels. The material is pasted at the end of this prompt (or, if none is pasted, work from the topic)."; },
+      task: function(c){ return "Adapt learning material on \u201C" + c.topic + "\u201D for a " + c.grade + (c.subject ? " " + c.subject : "") + " class so it works at three levels. The material is pasted at the end of this message (or, if none is pasted, work from the topic)."; },
       format: [
         "Version 1 \u2014 Below level: simpler vocabulary, shorter sentences, the same key facts, plus one support scaffold (a word bank, sentence starters or a partially completed example).",
         "Version 2 \u2014 At level: the standard version for the class.",
@@ -257,7 +257,7 @@ footer{margin-top:40px;color:var(--muted);font-size:14px;border-top:1px solid va
       ]
     },
     notes: {
-      task: function(c){ return "Turn the material pasted at the end of this prompt into clear study notes on \u201C" + c.topic + "\u201D for a " + c.grade + (c.subject ? " " + c.subject : "") + " student."; },
+      task: function(c){ return "Turn the material pasted at the end of this message into clear study notes on \u201C" + c.topic + "\u201D for a " + c.grade + (c.subject ? " " + c.subject : "") + " student."; },
       format: [
         "Organise the notes under short headings, with the key ideas as bullet points.",
         "Define every key term in one simple sentence the first time it appears.",
@@ -332,7 +332,7 @@ footer{margin-top:40px;color:var(--muted);font-size:14px;border-top:1px solid va
     var btn = this;
     function done(){
       btn.textContent = 'Copied \u2713';
-      setTimeout(function(){ btn.textContent = 'Copy prompt'; }, 1600);
+      setTimeout(function(){ btn.textContent = 'Copy My Resource'; }, 1600);
     }
     if(navigator.clipboard && navigator.clipboard.writeText){
       navigator.clipboard.writeText(output.value).then(done, function(){
