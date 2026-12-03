@@ -255,6 +255,52 @@ footer{border-top:1px solid var(--line);margin-top:34px;padding:26px 0 36px;colo
 @media (prefers-reduced-motion: reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1506845599704081" crossorigin="anonymous"></script>
+<style>
+/* === Daily Quiz Challenge (hero feature panel) === */
+.quiz-panel{background:var(--surface);border:1px solid var(--line);border-radius:18px;border-top:4px solid var(--accent);box-shadow:var(--shadow);padding:26px;margin:6px 0 4px}
+.quiz-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.quiz-date{font-weight:800;color:var(--accent-deep)}
+.quiz-panel .stats{display:flex;gap:8px;flex-wrap:wrap}
+.qstat{background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700}
+.qstat span{color:var(--muted);font-weight:600}
+.quiz-panel .bigbtn{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:13px 22px;cursor:pointer;font-weight:700;font-size:16px;width:100%;transition:background .15s ease,transform .15s ease,box-shadow .15s ease;box-shadow:0 6px 16px rgba(11,110,90,.25)}
+.quiz-panel .bigbtn:hover{background:var(--accent-deep);transform:translateY(-1px)}
+.quiz-panel .ghostbtn{background:var(--surface);color:var(--accent-deep);border:1px solid var(--accent);border-radius:8px;padding:11px 18px;cursor:pointer;font-weight:600;font:inherit;transition:background .15s ease}
+.quiz-panel .ghostbtn:hover{background:var(--accent-soft)}
+.progress-line{display:flex;justify-content:space-between;font-size:14px;font-weight:700;color:var(--muted);margin-bottom:8px}
+.timerbar{height:10px;background:var(--surface2);border-radius:999px;overflow:hidden;border:1px solid var(--line)}
+.timerbar i{display:block;height:100%;width:100%;background:var(--accent);border-radius:999px;transition:width .1s linear}
+.timerbar i.low{background:var(--coral)}
+.qtext{font-family:"Newsreader",Georgia,serif;font-size:23px;line-height:1.35;margin:18px 0 14px}
+.qcat{display:inline-block;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:3px 11px;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase}
+.opts{display:grid;gap:10px}
+.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:13px 15px;font:inherit;font-size:16px;cursor:pointer;color:var(--ink);transition:border-color .15s ease,background .15s ease,transform .12s ease}
+.opt:hover{border-color:var(--accent);background:var(--accent-soft);transform:translateY(-1px);box-shadow:0 4px 12px rgba(11,60,48,.10)}
+.opt .letter{flex:none;width:30px;height:30px;border-radius:50%;background:var(--surface2);border:1px solid var(--line);display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:14px}
+.opt.correct{background:var(--accent-soft);border-color:var(--accent);color:var(--accent-deep);font-weight:700}
+.opt.correct .letter{background:var(--accent);color:#fff;border-color:var(--accent)}
+.opt.wrong{background:var(--coral-soft);border-color:var(--coral);color:var(--coral);font-weight:700}
+.opt.wrong .letter{background:var(--coral);color:#fff;border-color:var(--coral)}
+.opt:disabled{cursor:default;opacity:.92}
+.opt:disabled:hover{transform:none;box-shadow:none}
+.explain{display:none;margin-top:14px;background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:12px 15px;font-size:15px}
+.explain.show{display:block;animation:dqFadeUp .3s ease}
+.nextrow{margin-top:14px;display:none}
+.nextrow.show{display:block}
+.endscore{font-family:"Newsreader",Georgia,serif;font-size:52px;line-height:1;text-align:center;margin:10px 0 2px;color:var(--accent-deep)}
+.endrate{text-align:center;font-size:18px;font-weight:800;color:var(--accent-deep);margin:0 0 6px}
+.endstats{text-align:center;color:var(--muted);margin:0 0 18px}
+.endbtns{display:grid;gap:10px}
+.sharemsg{text-align:center;font-size:14px;color:var(--accent-deep);font-weight:700;min-height:20px;margin-top:10px}
+.quiz-panel .hidden{display:none!important}
+.quiz-panel .center{text-align:center}
+.qanim .qtext,.qanim .opts,.qanim .qcat{animation:dqFadeSlide .35s ease}
+@keyframes dqFadeSlide{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
+@keyframes dqFadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+#endScreen:not(.hidden){animation:dqFadeUp .4s ease}
+@media(max-width:640px){.quiz-panel{padding:16px}.qtext{font-size:20px}.endscore{font-size:44px}}
+@media (prefers-reduced-motion: reduce){.qanim .qtext,.qanim .opts,.qanim .qcat,.explain.show,#endScreen:not(.hidden){animation:none}.opt,.quiz-panel .bigbtn{transition:none}}
+</style>
 </head>
 <body>
 
@@ -266,7 +312,7 @@ footer{border-top:1px solid var(--line);margin-top:34px;padding:26px 0 36px;colo
 <header class="site"><div class="wrap nav">
   <a class="logo" href="#">TeachPrep<em>AI</em><small>AI Tools for Teachers</small></a>
   <nav class="main" aria-label="Main">
-    <a href="#" class="active">Home</a><a href="#latest">Articles</a><a href="#tools">Top Tools</a><a href="#calculator">Free Calculator</a><a href="prompt-generator.html">Teacher AI</a><a href="#markets">By Country</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+    <a href="#" class="active">Home</a><a href="#latest">Articles</a><a href="#tools">Top Tools</a><a href="#calculator">Free Calculator</a><a href="prompt-generator.html">Teacher AI</a><a href="daily-quiz.html">Daily Quiz</a><a href="#markets">By Country</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
   </nav>
   <div class="nav-actions">
     <label class="searchbox" aria-label="Search articles"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search tools, guides…" /></label>
@@ -274,7 +320,7 @@ footer{border-top:1px solid var(--line);margin-top:34px;padding:26px 0 36px;colo
     <button class="icon-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
   </div>
 </div>
-<div class="mobile-nav" id="mobileNav"><a href="#">Home</a><a href="#latest">Articles</a><a href="#tools">Top Tools</a><a href="#calculator">Calculator</a><a href="prompt-generator.html">Teacher AI</a><a href="#markets">By Country</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+<div class="mobile-nav" id="mobileNav"><a href="#">Home</a><a href="#latest">Articles</a><a href="#tools">Top Tools</a><a href="#calculator">Calculator</a><a href="prompt-generator.html">Teacher AI</a><a href="daily-quiz.html">Daily Quiz</a><a href="#markets">By Country</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
 </header>
 
 <main class="wrap">
@@ -303,6 +349,46 @@ footer{border-top:1px solid var(--line);margin-top:34px;padding:26px 0 36px;colo
     </div>
   </div></section>
 
+  <!-- DAILY QUIZ CHALLENGE — hero feature -->
+  <section class="section" id="daily-quiz" style="padding-top:14px">
+    <div class="section-head"><div><h2>🎯 Daily Quiz Challenge</h2><p>Today's free quiz game — 10 questions, 15 seconds each, the same quiz for everyone today. Play it right here, then come back tomorrow for a fresh set.</p></div><a class="btn btn-ghost" href="daily-quiz.html">Open the quiz page →</a></div>
+    <div class="quiz-panel" id="quizBox">
+  <div class="quiz-head">
+    <span class="quiz-date" id="quizDate">Today's Quiz</span>
+    <div class="stats">
+      <span class="qstat">🔥 Streak: <span id="statStreak">0 days</span></span>
+      <span class="qstat">🏆 Best: <span id="statBest">–</span></span>
+    </div>
+  </div>
+  <div id="startScreen">
+    <p class="center" style="color:var(--muted)">10 questions on science, geography, history, maths, English and more. You get <b>15 seconds per question</b> — no going back! A fresh set arrives every day, so come back tomorrow to keep your streak alive.</p>
+    <button type="button" class="bigbtn" id="startBtn">Start Today's Quiz ▶</button>
+    <p class="center" id="playedNote" style="color:var(--muted);font-size:14px"></p>
+  </div>
+  <div id="quizScreen" class="hidden">
+    <div class="progress-line"><span id="progressText">Question 1 of 10</span><span>Score: <span id="scoreText">0</span></span></div>
+    <div class="timerbar"><i id="timerFill"></i></div>
+    <div style="margin-top:14px"><span class="qcat" id="qCat">General</span></div>
+    <p class="qtext" id="qText"></p>
+    <div class="opts" id="optsBox"></div>
+    <div class="explain" id="explainBox"></div>
+    <div class="nextrow" id="nextRow"><button type="button" class="bigbtn" id="nextBtn">Next Question →</button></div>
+  </div>
+  <div id="endScreen" class="hidden">
+    <p class="center" style="color:var(--muted);margin-bottom:0">Your score today</p>
+    <p class="endscore"><span id="finalScore">0</span>/10</p>
+    <p class="endrate" id="ratingLine"></p>
+    <p class="endstats" id="endStats"></p>
+    <div class="endbtns">
+      <button type="button" class="bigbtn" id="shareBtn">Share My Score 📣</button>
+      <button type="button" class="ghostbtn" id="againBtn">Play Again (same questions)</button>
+    </div>
+    <p class="sharemsg" id="shareMsg"></p>
+    <p class="center" style="color:var(--muted);font-size:14px">A new quiz unlocks at midnight. See you tomorrow!</p>
+  </div>
+    </div>
+  </section>
+
   <!-- TRENDING FOR TEACHERS -->
   <section class="trending" aria-label="Trending for teachers">
     <h2>🔥 Trending with teachers this week</h2>
@@ -316,7 +402,7 @@ footer{border-top:1px solid var(--line);margin-top:34px;padding:26px 0 36px;colo
 
   <!-- ARTICLES -->
   <section class="section" id="latest">
-    <div class="section-head"><div><h2>Latest reviews &amp; teacher guides</h2><p>Every article is a static, fast-loading page built for search — written for one job: helping a busy teacher pick the right tool faster.</p></div><span style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><span class="fresh-chip"><i class="dot"></i> Updated Dec 2026</span><span class="meta" id="resultCount">13 articles</span></span></div>
+    <div class="section-head"><div><h2>Latest reviews &amp; teacher guides</h2><p>Every article is a static, fast-loading page built for search — written for one job: helping a busy teacher pick the right tool faster.</p></div><span style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><span class="fresh-chip"><i class="dot"></i> Updated Dec 2026</span><span class="meta" id="resultCount">15 articles</span></span></div>
     <div class="filters" role="group" aria-label="Filter by category">
       <button class="pill active" data-filter="all">All</button>
       <button class="pill" data-filter="planning">Lesson Planning</button>
@@ -326,6 +412,10 @@ footer{border-top:1px solid var(--line);margin-top:34px;padding:26px 0 36px;colo
       <button class="pill" data-filter="prompts">Prompts &amp; Productivity</button>
     </div>
     <div class="grid" id="articleGrid">
+      <article class="card" data-cat="quiz" data-title="daily quiz challenge free quiz game daily quiz trivia game quiz of the day general knowledge teachers students">
+        <div class="card-media type-cover" style="background:var(--accent-soft)"><div><div style="font-size:28px">🎯</div><div class="big">Today's quiz<br>is live</div><div style="color:var(--muted);font-size:13px;margin-top:8px">10 questions · 15 seconds each · New every day</div></div><span class="tag aff">★ NEW GAME</span></div>
+        <div class="card-body"><h3>Daily Quiz Challenge: today's free quiz game</h3><p>Ten fresh general-knowledge questions every day — the same quiz for everyone. Beat the timer, keep your streak and share your score.</p><div class="card-foot"><span class="meta"><span>2 min</span><span>Free game</span></span><span><a class="read-link" href="daily-quiz.html">Play →</a><button class="bookmark" aria-label="Save article">♡</button></span></div></div>
+      </article>
             <article class="card" data-cat="prompts" data-title="epstein files bill explained epstein files transparency act senate vote epstein files release date what is in the epstein files epstein files list trump doj justice department">
         <div class="card-media"><img src="epstein-files-hero.jpg" alt="Epstein files — United States Capitol photograph with the headline 'Epstein Files: Will All the Files Come Out?'" loading="lazy"><span class="tag aff">📰 NEWS EXPLAINED</span></div>
         <div class="card-body"><h3>Epstein files bill explained: what the Senate passed and what happens next (2026)</h3><p>The Senate unanimously passed the Epstein Files Transparency Act II after a 419–4 House vote. The release timeline, what is in the files, what can still be withheld — and why there is no single release date.</p><div class="card-foot"><span class="meta"><span>7 min</span><span>USA News</span></span><span><a class="read-link" href="epstein-files-bill-explained-2026.html">Read →</a><button class="bookmark" aria-label="Save article">♡</button></span></div></div>
@@ -650,6 +740,277 @@ mobileNav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',f
     var cs = document.getElementById('contactSuccess'); if (cs) cs.style.display = 'block';
     var cf = document.getElementById('contactForm'); if (cf) cf.style.display = 'none';
   }
+})();
+</script>
+<script>
+(function(){
+"use strict";
+var QUESTIONS = [
+/* Science */
+{c:"Science",q:"What is the chemical formula for water?",o:["CO2","H2O","O2","NaCl"],a:1,e:"Water is made of two hydrogen atoms and one oxygen atom — H2O."},
+{c:"Science",q:"Which planet is known as the Red Planet?",o:["Venus","Jupiter","Mars","Saturn"],a:2,e:"Mars looks red because its surface is rich in iron oxide — rust."},
+{c:"Science",q:"Which gas do plants absorb from the air to make food?",o:["Oxygen","Nitrogen","Carbon dioxide","Hydrogen"],a:2,e:"Plants take in carbon dioxide for photosynthesis and release oxygen."},
+{c:"Science",q:"Which part of the cell is called its powerhouse?",o:["Nucleus","Ribosome","Golgi body","Mitochondria"],a:3,e:"Mitochondria release the energy the cell needs from food."},
+{c:"Science",q:"What is the largest organ of the human body?",o:["Liver","Skin","Heart","Lung"],a:1,e:"The skin is the body's largest organ, protecting everything inside."},
+{c:"Science",q:"Which force keeps our feet on the ground?",o:["Magnetism","Friction","Gravity","Inertia"],a:2,e:"Gravity pulls objects towards the centre of the Earth."},
+{c:"Science",q:"At sea level, water boils at which temperature?",o:["90°C","95°C","100°C","120°C"],a:2,e:"At standard sea-level pressure, water boils at 100°C (212°F)."},
+{c:"Science",q:"What is the chemical symbol for gold?",o:["Gd","Go","Ag","Au"],a:3,e:"Au comes from 'aurum', the Latin word for gold."},
+{c:"Science",q:"How many legs does a spider have?",o:["6","8","10","12"],a:1,e:"Spiders are arachnids and have eight legs — insects have six."},
+{c:"Science",q:"Which is the hardest naturally occurring substance?",o:["Iron","Quartz","Diamond","Titanium"],a:2,e:"Diamond, a form of pure carbon, tops the hardness scale."},
+{c:"Science",q:"Roughly how fast does light travel?",o:["300 km per second","3,000 km per second","30,000 km per second","300,000 km per second"],a:3,e:"Light travels at about 300,000 kilometres per second in a vacuum."},
+{c:"Science",q:"Which gas do humans need to breathe to stay alive?",o:["Carbon dioxide","Oxygen","Nitrogen","Helium"],a:1,e:"Our bodies use oxygen to release energy from food."},
+/* Geography & capitals */
+{c:"Geography",q:"What is the capital of Australia?",o:["Sydney","Melbourne","Canberra","Perth"],a:2,e:"Canberra is Australia's capital — Sydney is its largest city."},
+{c:"Geography",q:"What is the capital of Japan?",o:["Kyoto","Osaka","Tokyo","Nagoya"],a:2,e:"Tokyo has been Japan's capital since 1868."},
+{c:"Geography",q:"What is the capital of Canada?",o:["Toronto","Ottawa","Vancouver","Montreal"],a:1,e:"Ottawa is Canada's capital; Toronto is its largest city."},
+{c:"Geography",q:"Which is generally considered the longest river in the world?",o:["Amazon","Yangtze","Mississippi","Nile"],a:3,e:"The Nile, at about 6,650 km, is generally considered the longest."},
+{c:"Geography",q:"What is the largest hot desert in the world?",o:["Gobi","Sahara","Arabian","Kalahari"],a:1,e:"The Sahara covers most of North Africa — almost the size of the USA."},
+{c:"Geography",q:"Mount Everest sits on the border of Nepal and which other region?",o:["India","Bhutan","Tibet (China)","Pakistan"],a:2,e:"Everest straddles the Nepal–Tibet border in the Himalayas."},
+{c:"Geography",q:"What is the capital of Brazil?",o:["Rio de Janeiro","São Paulo","Brasília","Salvador"],a:2,e:"Brasília, a purpose-built capital, opened in 1960."},
+{c:"Geography",q:"Which is the smallest continent by land area?",o:["Europe","Australia","Antarctica","Africa"],a:1,e:"Australia is the smallest continent, at about 7.7 million km²."},
+{c:"Geography",q:"Which is the largest ocean on Earth?",o:["Atlantic","Indian","Arctic","Pacific"],a:3,e:"The Pacific Ocean covers about a third of Earth's surface."},
+{c:"Geography",q:"What is the capital of Egypt?",o:["Alexandria","Giza","Cairo","Luxor"],a:2,e:"Cairo, founded in 969 CE, is Egypt's capital and largest city."},
+{c:"Geography",q:"The Great Wall is a landmark of which country?",o:["Japan","China","Mongolia","South Korea"],a:1,e:"The Great Wall of China stretches over 21,000 km in total."},
+{c:"Geography",q:"Which river flows through London?",o:["Severn","Thames","Trent","Mersey"],a:1,e:"The River Thames flows 346 km through southern England, past London."},
+{c:"Geography",q:"What is the capital of France?",o:["Lyon","Marseille","Paris","Nice"],a:2,e:"Paris has been France's capital for centuries."},
+/* History */
+{c:"History",q:"Who was the first person to walk on the Moon?",o:["Buzz Aldrin","Yuri Gagarin","Neil Armstrong","Michael Collins"],a:2,e:"Neil Armstrong stepped onto the Moon on 20 July 1969."},
+{c:"History",q:"In which year did World War II end?",o:["1943","1944","1945","1947"],a:2,e:"World War II ended in 1945."},
+{c:"History",q:"Who was the first President of the United States?",o:["Abraham Lincoln","Thomas Jefferson","John Adams","George Washington"],a:3,e:"George Washington served from 1789 to 1797."},
+{c:"History",q:"The ancient Egyptians wrote using what?",o:["Latin","Hieroglyphs","Cuneiform","Runes"],a:1,e:"Hieroglyphs used pictures and symbols for words and sounds."},
+{c:"History",q:"In which year did the Titanic sink?",o:["1905","1912","1918","1923"],a:1,e:"The Titanic sank on its maiden voyage in April 1912."},
+{c:"History",q:"Who is credited with the movable-type printing press in Europe?",o:["Leonardo da Vinci","Isaac Newton","Johannes Gutenberg","Galileo Galilei"],a:2,e:"Gutenberg's press, from around 1440, transformed book-making."},
+{c:"History",q:"In which year did the Berlin Wall fall?",o:["1985","1987","1989","1991"],a:2,e:"The Berlin Wall fell on 9 November 1989."},
+{c:"History",q:"The ancient Olympic Games began in which country?",o:["Italy","Greece","Turkey","Egypt"],a:1,e:"The Games began in Olympia, Greece, in 776 BCE."},
+{c:"History",q:"What language was spoken in the ancient Roman Empire?",o:["Greek","Latin","Arabic","Hebrew"],a:1,e:"Latin was Rome's language — and the root of French, Spanish and Italian."},
+{c:"History",q:"On which date does the USA celebrate Independence Day?",o:["4 July","1 January","25 December","14 June"],a:0,e:"Independence Day marks 4 July 1776."},
+/* Maths */
+{c:"Maths",q:"What is 12 × 8?",o:["84","92","96","108"],a:2,e:"12 × 8 = 96."},
+{c:"Maths",q:"The angles inside any triangle add up to…",o:["90°","180°","270°","360°"],a:1,e:"The interior angles of a triangle always total 180°."},
+{c:"Maths",q:"What is 15% of 200?",o:["15","20","30","45"],a:2,e:"10% of 200 is 20 and 5% is 10, so 15% is 30."},
+{c:"Maths",q:"What is the square root of 144?",o:["11","12","14","16"],a:1,e:"12 × 12 = 144, so the square root of 144 is 12."},
+{c:"Maths",q:"What is the next prime number after 7?",o:["9","10","11","13"],a:2,e:"9 is 3 × 3, so the next prime after 7 is 11."},
+{c:"Maths",q:"How many sides does a hexagon have?",o:["5","6","7","8"],a:1,e:"'Hexa' means six — a hexagon has six sides."},
+{c:"Maths",q:"What is 9 + 6 × 2?",o:["30","24","21","27"],a:2,e:"Multiplication first: 6 × 2 = 12, then 9 + 12 = 21."},
+{c:"Maths",q:"Half of 250 is…",o:["100","115","125","150"],a:2,e:"250 ÷ 2 = 125."},
+{c:"Maths",q:"Pi (π) is approximately…",o:["2.14","3.14","3.41","4.13"],a:1,e:"Pi is about 3.14159 — the ratio of a circle's circumference to its diameter."},
+{c:"Maths",q:"How many minutes are there in 2.5 hours?",o:["120","140","150","175"],a:2,e:"2.5 × 60 = 150 minutes."},
+/* English */
+{c:"English",q:"What is the past tense of 'go'?",o:["Goed","Went","Gone away","Going"],a:1,e:"'Go' is irregular — its past tense is 'went'."},
+{c:"English",q:"What is the plural of 'child'?",o:["Childs","Childes","Children","Childrens"],a:2,e:"The plural of child is children."},
+{c:"English",q:"Which word is the opposite of 'ancient'?",o:["Old","Modern","Antique","Historic"],a:1,e:"Ancient means very old; its opposite is modern."},
+{c:"English",q:"Which word is a synonym for 'happy'?",o:["Joyful","Tired","Angry","Quiet"],a:0,e:"Joyful means full of joy — a synonym for happy."},
+{c:"English",q:"A group of wolves is called a…",o:["Herd","Flock","Pack","Swarm"],a:2,e:"Wolves live and hunt together in a pack."},
+{c:"English",q:"Who wrote the play 'Romeo and Juliet'?",o:["Charles Dickens","William Shakespeare","Jane Austen","J.K. Rowling"],a:1,e:"Shakespeare wrote Romeo and Juliet in the 1590s."},
+{c:"English",q:"How many vowels are in the English alphabet?",o:["4","5","6","7"],a:1,e:"The five vowels are A, E, I, O and U."},
+{c:"English",q:"In 'She ran quickly', the word 'quickly' is a…",o:["Noun","Verb","Adjective","Adverb"],a:3,e:"'Quickly' describes how she ran, so it is an adverb."},
+/* Inventions & famous firsts */
+{c:"Inventions",q:"Who is credited with inventing the telephone?",o:["Thomas Edison","Alexander Graham Bell","Nikola Tesla","Samuel Morse"],a:1,e:"Bell received the first telephone patent in 1876."},
+{c:"Inventions",q:"Who is often called the first computer programmer?",o:["Ada Lovelace","Marie Curie","Florence Nightingale","Amelia Earhart"],a:0,e:"Ada Lovelace wrote an algorithm for Babbage's Analytical Engine in the 1840s."},
+{c:"Inventions",q:"Who discovered penicillin?",o:["Louis Pasteur","Alexander Fleming","Joseph Lister","Edward Jenner"],a:1,e:"Fleming noticed penicillin mould killing bacteria in 1928."},
+{c:"Inventions",q:"The Wright brothers are famous for…",o:["The first car","The first powered flight","The telephone","The steam engine"],a:1,e:"Their first powered, controlled flight was in December 1903."},
+{c:"Inventions",q:"The internet grew out of which earlier network?",o:["ARPANET","TELNET","USENET","BITNET"],a:0,e:"ARPANET, a US defence research network, began in 1969."},
+{c:"Inventions",q:"Thomas Edison is best known for developing which practical invention?",o:["The radio","The electric light bulb","The aeroplane","The television"],a:1,e:"Edison developed a practical, long-lasting light bulb and the power systems to run it."},
+/* General knowledge */
+{c:"General Knowledge",q:"What is the fastest land animal?",o:["Lion","Horse","Cheetah","Greyhound"],a:2,e:"A cheetah can reach about 60–70 km/h in short bursts."},
+{c:"General Knowledge",q:"What is the largest mammal in the world?",o:["African elephant","Blue whale","Giraffe","Hippopotamus"],a:1,e:"The blue whale can grow to 30 metres and 180 tonnes."},
+{c:"General Knowledge",q:"How many rings appear on the Olympic flag?",o:["4","5","6","7"],a:1,e:"The five rings represent the inhabited continents."},
+{c:"General Knowledge",q:"What is the currency of Japan?",o:["Won","Yuan","Yen","Ringgit"],a:2,e:"Japan's currency is the yen (¥)."},
+{c:"General Knowledge",q:"At the start of a chess game, each player has how many pieces?",o:["12","14","16","18"],a:2,e:"Each player starts with 16 pieces, including 8 pawns."},
+{c:"General Knowledge",q:"Honey is made by which insect?",o:["Ants","Bees","Butterflies","Wasps"],a:1,e:"Honey bees make honey from flower nectar."}
+];
+
+var GAME_LEN = 10, TIME_PER_Q = 15;
+var startScreen = document.getElementById('startScreen');
+var quizScreen = document.getElementById('quizScreen');
+var endScreen = document.getElementById('endScreen');
+var optsBox = document.getElementById('optsBox');
+var explainBox = document.getElementById('explainBox');
+var nextRow = document.getElementById('nextRow');
+var nextBtn = document.getElementById('nextBtn');
+var timerFill = document.getElementById('timerFill');
+
+function todayKey(d){
+  d = d || new Date();
+  var m = d.getMonth()+1, day = d.getDate();
+  return d.getFullYear() + "-" + (m<10?"0"+m:m) + "-" + (day<10?"0"+day:day);
+}
+function seedFromString(s){
+  var h = 2166136261;
+  for(var i=0;i<s.length;i++){ h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return h >>> 0;
+}
+function mulberry32(seed){
+  var t = seed >>> 0;
+  return function(){
+    t += 0x6D2B79F5;
+    var r = Math.imul(t ^ (t >>> 15), t | 1);
+    r ^= r + Math.imul(r ^ (r >>> 7), r | 61);
+    return ((r ^ (r >>> 14)) >>> 0) / 4294967296;
+  };
+}
+function todaysQuestions(){
+  var rnd = mulberry32(seedFromString("teachprepai-daily-quiz-" + todayKey()));
+  var idx = QUESTIONS.map(function(_, i){ return i; });
+  for(var i = idx.length - 1; i > 0; i--){
+    var j = Math.floor(rnd() * (i + 1));
+    var tmp = idx[i]; idx[i] = idx[j]; idx[j] = tmp;
+  }
+  return idx.slice(0, GAME_LEN).map(function(qi){
+    var src = QUESTIONS[qi];
+    var order = src.o.map(function(_, i){ return i; });
+    for(var k = order.length - 1; k > 0; k--){
+      var j2 = Math.floor(rnd() * (k + 1));
+      var t2 = order[k]; order[k] = order[j2]; order[j2] = t2;
+    }
+    return {
+      c: src.c, q: src.q, e: src.e,
+      o: order.map(function(oi){ return src.o[oi]; }),
+      a: order.indexOf(src.a)
+    };
+  });
+}
+
+function lsGet(k){ try { return window.localStorage.getItem(k); } catch(e){ return null; } }
+function lsSet(k, v){ try { window.localStorage.setItem(k, v); } catch(e){} }
+
+function refreshStats(){
+  var best = lsGet('tpai_quiz_best');
+  var streak = parseInt(lsGet('tpai_quiz_streak') || '0', 10);
+  document.getElementById('statBest').textContent = (best === null ? "–" : best + "/10");
+  document.getElementById('statStreak').textContent = streak + (streak === 1 ? " day" : " days");
+  var played = document.getElementById('playedNote');
+  if(lsGet('tpai_quiz_lastPlayed') === todayKey()){
+    played.textContent = "You have already played today's quiz — you can play again for practice, and your streak is safe.";
+  } else { played.textContent = ""; }
+}
+
+var quiz = [], current = 0, score = 0, timerId = null, timeLeft = 0, answered = false;
+
+function stopTimer(){ if(timerId){ clearInterval(timerId); timerId = null; } }
+function startTimer(){
+  stopTimer();
+  timeLeft = TIME_PER_Q;
+  timerFill.style.width = "100%";
+  timerFill.classList.remove('low');
+  timerId = setInterval(function(){
+    timeLeft -= 0.1;
+    if(timeLeft <= 0){ timeLeft = 0; timerFill.style.width = "0%"; stopTimer(); reveal(-1); return; }
+    timerFill.style.width = (timeLeft / TIME_PER_Q * 100) + "%";
+    if(timeLeft <= 5) timerFill.classList.add('low');
+  }, 100);
+}
+
+function showQuestion(){
+  answered = false;
+  var item = quiz[current];
+  document.getElementById('progressText').textContent = "Question " + (current + 1) + " of " + GAME_LEN;
+  document.getElementById('scoreText').textContent = score;
+  document.getElementById('qCat').textContent = item.c;
+  document.getElementById('qText').textContent = item.q;
+  explainBox.className = "explain"; explainBox.textContent = "";
+  nextRow.className = "nextrow";
+  optsBox.innerHTML = "";
+  var letters = ["A","B","C","D"];
+  item.o.forEach(function(text, i){
+    var b = document.createElement('button');
+    b.type = "button"; b.className = "opt";
+    var l = document.createElement('span'); l.className = "letter"; l.textContent = letters[i];
+    b.appendChild(l); b.appendChild(document.createTextNode(text));
+    b.addEventListener('click', function(){ reveal(i); });
+    optsBox.appendChild(b);
+  });
+  quizScreen.classList.remove('qanim'); void quizScreen.offsetWidth; quizScreen.classList.add('qanim');
+  startTimer();
+}
+
+function reveal(chosen){
+  if(answered) return;
+  answered = true; stopTimer();
+  var item = quiz[current];
+  var buttons = optsBox.querySelectorAll('.opt');
+  buttons.forEach(function(b, i){
+    b.disabled = true;
+    if(i === item.a) b.classList.add('correct');
+    else if(i === chosen) b.classList.add('wrong');
+  });
+  if(chosen === item.a){ score++; }
+  document.getElementById('scoreText').textContent = score;
+  var rightText = item.o[item.a];
+  explainBox.innerHTML = "";
+  var head = document.createElement('b');
+  head.textContent = (chosen === item.a) ? "✓ Correct! " : (chosen === -1 ? "⏰ Time's up! The answer is: " + rightText + ". " : "✗ Not quite — the answer is: " + rightText + ". ");
+  explainBox.appendChild(head);
+  explainBox.appendChild(document.createTextNode(item.e));
+  explainBox.classList.add('show');
+  nextBtn.textContent = (current === GAME_LEN - 1) ? "See My Results →" : "Next Question →";
+  nextRow.classList.add('show');
+}
+
+function ratingFor(s){
+  if(s === 10) return "🏆 Perfect score — Quiz Champion!";
+  if(s >= 8) return "🌟 Excellent — trivia star!";
+  if(s >= 6) return "👏 Great job — sharp mind!";
+  if(s >= 4) return "👍 Good try — warming up!";
+  return "💪 Keep practising — tomorrow is a new quiz!";
+}
+
+function finish(){
+  stopTimer();
+  quizScreen.classList.add('hidden');
+  endScreen.classList.remove('hidden');
+  document.getElementById('finalScore').textContent = score;
+  document.getElementById('ratingLine').textContent = ratingFor(score);
+  var best = parseInt(lsGet('tpai_quiz_best') || '-1', 10);
+  if(score > best){ lsSet('tpai_quiz_best', String(score)); best = score; }
+  var last = lsGet('tpai_quiz_lastPlayed'), streak = parseInt(lsGet('tpai_quiz_streak') || '0', 10);
+  var today = todayKey();
+  if(last !== today){
+    var y = new Date(); y.setDate(y.getDate() - 1);
+    streak = (last === todayKey(y)) ? streak + 1 : 1;
+    lsSet('tpai_quiz_streak', String(streak));
+    lsSet('tpai_quiz_lastPlayed', today);
+  }
+  document.getElementById('endStats').textContent = "Best score: " + best + "/10 · Day streak: " + streak + (streak === 1 ? " day" : " days");
+  document.getElementById('shareMsg').textContent = "";
+  refreshStats();
+}
+
+function startGame(){
+  quiz = todaysQuestions();
+  current = 0; score = 0;
+  startScreen.classList.add('hidden');
+  endScreen.classList.add('hidden');
+  quizScreen.classList.remove('hidden');
+  showQuestion();
+}
+
+document.getElementById('startBtn').addEventListener('click', startGame);
+document.getElementById('againBtn').addEventListener('click', startGame);
+nextBtn.addEventListener('click', function(){
+  if(current < GAME_LEN - 1){ current++; showQuestion(); } else { finish(); }
+});
+
+document.getElementById('shareBtn').addEventListener('click', function(){
+  var text = "I scored " + score + "/10 on today's TeachPrepAI Daily Quiz Challenge! Can you beat me? https://teachprepai.site/daily-quiz.html";
+  var msg = document.getElementById('shareMsg');
+  function copied(){ msg.textContent = "Share text copied — paste it anywhere to challenge your friends!"; }
+  if(navigator.share){
+    navigator.share({ title: "Daily Quiz Challenge", text: text }).catch(function(){
+      if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(copied, copied); }
+    });
+  } else if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(copied, function(){
+      window.prompt("Copy your share text:", text);
+    });
+  } else {
+    window.prompt("Copy your share text:", text);
+  }
+});
+
+var d = new Date();
+document.getElementById('quizDate').textContent = "📅 " + d.toLocaleDateString(undefined, { weekday:'long', day:'numeric', month:'long', year:'numeric' });
+refreshStats();
 })();
 </script>
 </body>
