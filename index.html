@@ -511,7 +511,7 @@ footer{border-top:1px solid var(--line);margin-top:34px;padding:26px 0 36px;colo
           <input type="hidden" name="_subject" value="New TeachPrepAI contact form message">
           <input type="hidden" name="_template" value="table">
           <input type="hidden" name="_captcha" value="true">
-          <input type="hidden" name="_next" value="https://teachprepai.site/#contact">
+          <input type="hidden" name="_next" value="https://teachprepai.site/?sent=1#contact">
           <div class="field"><label for="cName">Your name</label><input type="text" id="cName" name="name" placeholder="Your name" required></div>
           <div class="field"><label for="cEmail">Email</label><input type="email" id="cEmail" name="email" placeholder="you@example.com" required></div>
           <div class="field"><label for="cType">I'm a…</label><select id="cType" name="visitor_type"><option>Teacher</option><option>School / District</option><option>EdTech brand — review request</option><option>Reader with a question</option></select></div>
@@ -645,6 +645,10 @@ mobileNav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',f
   }
   if (new URLSearchParams(window.location.search).get('subscribed') === '1') {
     ['nlSuccess','nlSuccess2'].forEach(function(id){ var el = document.getElementById(id); if (el) el.style.display = 'block'; });
+  }
+  if (new URLSearchParams(window.location.search).get('sent') === '1') {
+    var cs = document.getElementById('contactSuccess'); if (cs) cs.style.display = 'block';
+    var cf = document.getElementById('contactForm'); if (cf) cf.style.display = 'none';
   }
 })();
 </script>
