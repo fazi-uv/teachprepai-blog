@@ -3,17 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Teacher AI — Free Lesson Plan &amp; Quiz Tool | TeachPrepAI</title>
-<meta name="description" content="Teacher AI is a free tool for teachers: pick a task, add your subject and topic, and create lesson plans, quizzes, feedback and emails in seconds.">
+<title>Teacher AI — Free Research Assistant &amp; Resource Maker | TeachPrepAI</title>
+<meta name="description" content="Free Teacher AI for teachers: ask research questions and get answers from live web sources with references shown, plus a free maker for lesson plans and quizzes.">
 <link rel="canonical" href="https://teachprepai.site/prompt-generator">
-<meta property="og:title" content="Teacher AI — Free Lesson Plan &amp; Quiz Tool | TeachPrepAI">
-<meta property="og:description" content="Teacher AI is a free tool for teachers: pick a task, add your subject and topic, and create lesson plans, quizzes, feedback and emails in seconds.">
+<meta property="og:title" content="Teacher AI — Free Research Assistant &amp; Resource Maker | TeachPrepAI">
+<meta property="og:description" content="Free Teacher AI for teachers: ask research questions and get answers from live web sources with references shown, plus a free maker for lesson plans and quizzes.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://teachprepai.site/prompt-generator">
 <meta property="og:image" content="https://teachprepai.site/hero-teacher-workspace.webp">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Teacher AI — Free Lesson Plan &amp; Quiz Tool | TeachPrepAI">
-<meta name="twitter:description" content="Teacher AI is a free tool for teachers: pick a task, add your subject and topic, and create lesson plans, quizzes, feedback and emails in seconds.">
+<meta name="twitter:title" content="Teacher AI — Free Research Assistant &amp; Resource Maker | TeachPrepAI">
+<meta name="twitter:description" content="Free Teacher AI for teachers: ask research questions and get answers from live web sources with references shown, plus a free maker for lesson plans and quizzes.">
 <meta name="twitter:image" content="https://teachprepai.site/hero-teacher-workspace.webp">
 <style>
 :root{--bg:#F7F8F4;--surface:#FFFFFF;--surface2:#EFF3EC;--ink:#101613;--muted:#51645A;--line:#DFE6DC;--accent:#0B6E5A;--accent-deep:#084C3E;--accent-soft:#DFF0E9}
@@ -53,6 +53,31 @@ ol.steps{padding-left:22px}
 ol.steps li{margin-bottom:6px}
 footer{margin-top:40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:16px}
 @media(max-width:640px){.row{grid-template-columns:1fr}h1{font-size:27px}.tool{padding:16px}}
+
+
+/* === Teacher Research Assistant === */
+.research{border:2px solid var(--accent)}
+.r-title{margin:0 0 8px;font-size:24px;color:var(--accent-deep)}
+.r-intro{margin:0 0 14px}
+.quota{font-size:14px;font-weight:700;color:var(--accent-deep);background:var(--accent-soft);border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin:0 0 14px}
+.chatlog{display:flex;flex-direction:column;gap:12px;margin:0 0 14px;max-height:520px;overflow-y:auto}
+.msg{border-radius:12px;padding:12px 14px;font-size:15px;line-height:1.55;max-width:92%}
+.msg p{margin:0 0 8px}
+.msg p:last-child{margin-bottom:0}
+.msg.user{background:var(--accent);color:#fff;align-self:flex-end}
+.msg.bot{background:var(--surface2);border:1px solid var(--line);align-self:flex-start}
+.msg.thinking{color:var(--muted);font-style:italic}
+.sources{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px;font-size:13.5px}
+.sources b{display:block;margin-bottom:4px;color:var(--accent-deep)}
+.sources ol{margin:0;padding-left:20px}
+.sources li{margin-bottom:3px}
+.sources .dom{color:var(--muted)}
+.askrow{display:flex;gap:10px}
+.askrow input{flex:1;padding:12px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff;color:var(--ink)}
+.askrow input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.askbtn{width:auto;padding:12px 20px;white-space:nowrap}
+.askbtn:disabled,.askrow input:disabled{opacity:.55;cursor:not-allowed}
+@media(max-width:640px){.askrow{flex-direction:column}.askbtn{width:100%}.msg{max-width:100%}}
 
 /* === Unified site header (same as homepage) === */
 :root{--chip:#EFF3EC;--faint:#51645A;--accent-ink:#FFFFFF}
@@ -102,9 +127,35 @@ nav.main a:hover,nav.main a.active{color:var(--ink);background:var(--chip);box-s
 </header>
 <div class="wrap">
 <div class="pagehead"><h1>Teacher AI</h1>
-<p class="sub">Tell it what you need, and this free tool writes you a ready-to-paste set of instructions for ChatGPT, Claude or any AI chatbot — with the class context, structure and output format already built in. No sign-up, nothing leaves your browser.</p></div>
+<p class="sub">Ask a question and the Research Assistant looks it up on the live web first, then answers only from what it found — with every source listed so you can check it yourself. Scroll down and the free resource maker still builds lesson plans, quizzes, feedback and emails in seconds. No sign-up.</p></div>
 
 <div class="note"><b>Stay safe:</b> never paste student names or identifiable student work into a free chatbot account — check your school's policy first.</div>
+
+
+<h2 style="margin-top:26px">Teacher Research Assistant</h2>
+<div class="tool research" id="researchTool">
+  <p class="r-intro">Ask anything for your teaching research — what studies say about a strategy, a curriculum fact, a date in history, how a concept is explained. The assistant <b>searches the live web first</b>, answers only from what it finds, and lists its sources under every answer. If it cannot find a reliable source, it tells you instead of guessing.</p>
+  <p class="quota" id="quotaLine">Checking your free searches…</p>
+  <div class="field" style="margin-bottom:10px">
+    <label>Try an example</label>
+    <div class="chips" id="researchChips" style="margin-bottom:6px">
+      <button type="button" class="chip" data-q="What does research say about spaced practice and revision for secondary school students?">What does research say about spaced practice?</button>
+      <button type="button" class="chip" data-q="What are the key findings of recent studies on phonics instruction for early readers?">Phonics research for early readers</button>
+      <button type="button" class="chip" data-q="How much homework is appropriate for primary school children, according to research?">Homework in primary school</button>
+    </div>
+  </div>
+  <div class="chatlog" id="chatLog" aria-live="polite">
+    <div class="msg bot"><p>Hello! Ask me a research question and I will look it up live and show you my sources.</p></div>
+  </div>
+  <form id="askForm" class="askrow">
+    <input id="askInput" type="text" placeholder="e.g. What does research say about retrieval practice in maths?" autocomplete="off" maxlength="600" aria-label="Your research question">
+    <button type="submit" class="genbtn askbtn" id="askBtn">Search &amp; Answer</button>
+  </form>
+  <p class="hint" style="color:var(--muted);font-size:13px;margin-top:10px">Every answer comes from live web sources and lists its references. For anything important, open a source and check the fact there before using it in class.</p>
+</div>
+
+<h2>Make a classroom resource</h2>
+<p style="margin:0 0 6px">Tell it what you need, and this free tool writes you a ready-to-paste set of instructions for ChatGPT, Claude or any AI chatbot — with the class context, structure and output format already built in. Nothing leaves your browser.</p>
 
 <div class="tool">
   <div class="field">
@@ -412,6 +463,117 @@ nav.main a:hover,nav.main a.active{color:var(--ink);background:var(--chip);box-s
         outwrap.style.display = 'block';
         outwrap.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
+    });
+  });
+})();
+</script>
+
+
+<script>
+(function(){
+  var API = '/api/research';
+  var log = document.getElementById('chatLog');
+  var form = document.getElementById('askForm');
+  var input = document.getElementById('askInput');
+  var btn = document.getElementById('askBtn');
+  var quotaLine = document.getElementById('quotaLine');
+  if(!log || !form) return;
+
+  var uid = '';
+  try {
+    uid = localStorage.getItem('tpa_device_id') || '';
+    if(!uid){
+      uid = (window.crypto && crypto.randomUUID) ? crypto.randomUUID()
+        : 'dev-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10);
+      localStorage.setItem('tpa_device_id', uid);
+    }
+  } catch(e){ uid = 'dev-anon-' + Math.random().toString(36).slice(2, 10); }
+
+  function esc(s){
+    return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  }
+  function fmt(text){
+    var blocks = String(text).split(/\n\s*\n/);
+    return blocks.map(function(b){
+      var html = esc(b.trim())
+        .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+        .replace(/\n/g, '<br>');
+      return html ? '<p>' + html + '</p>' : '';
+    }).join('');
+  }
+  function domainOf(u){
+    try { return new URL(u).hostname.replace(/^www\./, ''); } catch(e){ return ''; }
+  }
+  function addMsg(cls, html){
+    var d = document.createElement('div');
+    d.className = 'msg ' + cls;
+    d.innerHTML = html;
+    log.appendChild(d);
+    log.scrollTop = log.scrollHeight;
+    return d;
+  }
+  function setQuota(left, limit){
+    quotaLine.textContent = 'You have ' + left + ' of ' + (limit || 100) + ' free research searches left this month.';
+  }
+  function notReady(){
+    quotaLine.textContent = 'The Research Assistant is being switched on — please check back very soon.';
+    btn.disabled = true; input.disabled = true;
+  }
+
+  fetch(API + '/quota?uid=' + encodeURIComponent(uid))
+    .then(function(r){
+      var ct = r.headers.get('content-type') || '';
+      if(!r.ok || ct.indexOf('json') === -1) throw new Error('not ready');
+      return r.json();
+    })
+    .then(function(d){ setQuota(d.left, d.limit); })
+    .catch(notReady);
+
+  function ask(question){
+    if(!question) return;
+    addMsg('user', '<p>' + esc(question) + '</p>');
+    input.value = '';
+    btn.disabled = true;
+    var thinking = addMsg('bot thinking', '<p>Searching the live web…</p>');
+    fetch(API + '/ask', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ uid: uid, question: question })
+    })
+    .then(function(r){ return r.json().catch(function(){ throw new Error('bad response'); }); })
+    .then(function(d){
+      thinking.remove();
+      if(d.error){
+        addMsg('bot', '<p>' + esc(d.error) + '</p>');
+      } else {
+        var html = fmt(d.answer || '');
+        if(d.sources && d.sources.length){
+          html += '<div class="sources"><b>Sources</b><ol>' + d.sources.map(function(s){
+            var dom = domainOf(s.url);
+            return '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.title || s.url) + '</a>' +
+              (dom ? ' <span class="dom">(' + esc(dom) + ')</span>' : '') + '</li>';
+          }).join('') + '</ol></div>';
+        }
+        addMsg('bot', html);
+      }
+      if(typeof d.left === 'number') setQuota(d.left, d.limit);
+      btn.disabled = false; input.focus();
+    })
+    .catch(function(){
+      thinking.remove();
+      addMsg('bot', '<p>The research service could not be reached just now. Please try again in a moment.</p>');
+      btn.disabled = false;
+    });
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    ask(input.value.trim());
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('#researchChips .chip'), function(chip){
+    chip.addEventListener('click', function(){
+      if(btn.disabled) return;
+      ask(chip.getAttribute('data-q'));
     });
   });
 })();
