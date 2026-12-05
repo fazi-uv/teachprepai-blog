@@ -72,6 +72,7 @@ footer{margin-top:40px;color:var(--muted);font-size:14px;border-top:1px solid va
 .sources ol{margin:0;padding-left:20px}
 .sources li{margin-bottom:3px}
 .sources .dom{color:var(--muted)}
+.searchedfor{font-size:13px;color:var(--muted);font-style:italic}
 .askrow{display:flex;gap:10px}
 .askrow input{flex:1;padding:12px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff;color:var(--ink)}
 .askrow input:focus{outline:2px solid var(--accent);outline-offset:1px}
@@ -546,7 +547,11 @@ nav.main a:hover,nav.main a.active{color:var(--ink);background:var(--chip);box-s
       if(d.error){
         addMsg('bot', '<p>' + esc(d.error) + '</p>');
       } else {
-        var html = fmt(d.answer || '');
+        var html = '';
+        if(d.searchedFor){
+          html += '<p class="searchedfor">Searched for: ' + esc(d.searchedFor) + '</p>';
+        }
+        html += fmt(d.answer || '');
         if(d.sources && d.sources.length){
           html += '<div class="sources"><b>Sources</b><ol>' + d.sources.map(function(s){
             var dom = domainOf(s.url);
