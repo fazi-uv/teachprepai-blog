@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-US">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,7 +10,7 @@
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#0B6E5A">
 <link rel="canonical" href="https://teachprepai.site/daily-quiz">
-<link rel="alternate" hreflang="en" href="https://teachprepai.site/daily-quiz">
+<link rel="alternate" hreflang="en-US" href="https://teachprepai.site/daily-quiz">
 <link rel="alternate" hreflang="x-default" href="https://teachprepai.site/daily-quiz">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TeachPrep AI">
@@ -28,7 +28,7 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebApplication",
+  "@type": "WebApplication", "inLanguage": "en-US",
   "name": "Daily Quiz Challenge",
   "url": "https://teachprepai.site/daily-quiz",
   "applicationCategory": "GameApplication",
@@ -221,7 +221,7 @@ var QUESTIONS = [
 {c:"Science",q:"Which gas do plants absorb from the air to make food?",o:["Oxygen","Nitrogen","Carbon dioxide","Hydrogen"],a:2,e:"Plants take in carbon dioxide for photosynthesis and release oxygen."},
 {c:"Science",q:"Which part of the cell is called its powerhouse?",o:["Nucleus","Ribosome","Golgi body","Mitochondria"],a:3,e:"Mitochondria release the energy the cell needs from food."},
 {c:"Science",q:"What is the largest organ of the human body?",o:["Liver","Skin","Heart","Lung"],a:1,e:"The skin is the body's largest organ, protecting everything inside."},
-{c:"Science",q:"Which force keeps our feet on the ground?",o:["Magnetism","Friction","Gravity","Inertia"],a:2,e:"Gravity pulls objects towards the centre of the Earth."},
+{c:"Science",q:"Which force keeps our feet on the ground?",o:["Magnetism","Friction","Gravity","Inertia"],a:2,e:"Gravity pulls objects towards the center of the Earth."},
 {c:"Science",q:"At sea level, water boils at which temperature?",o:["90°C","95°C","100°C","120°C"],a:2,e:"At standard sea-level pressure, water boils at 100°C (212°F)."},
 {c:"Science",q:"What is the chemical symbol for gold?",o:["Gd","Go","Ag","Au"],a:3,e:"Au comes from 'aurum', the Latin word for gold."},
 {c:"Science",q:"How many legs does a spider have?",o:["6","8","10","12"],a:1,e:"Spiders are arachnids and have eight legs — insects have six."},
@@ -278,11 +278,11 @@ var QUESTIONS = [
 {c:"Inventions",q:"Who is often called the first computer programmer?",o:["Ada Lovelace","Marie Curie","Florence Nightingale","Amelia Earhart"],a:0,e:"Ada Lovelace wrote an algorithm for Babbage's Analytical Engine in the 1840s."},
 {c:"Inventions",q:"Who discovered penicillin?",o:["Louis Pasteur","Alexander Fleming","Joseph Lister","Edward Jenner"],a:1,e:"Fleming noticed penicillin mould killing bacteria in 1928."},
 {c:"Inventions",q:"The Wright brothers are famous for…",o:["The first car","The first powered flight","The telephone","The steam engine"],a:1,e:"Their first powered, controlled flight was in December 1903."},
-{c:"Inventions",q:"The internet grew out of which earlier network?",o:["ARPANET","TELNET","USENET","BITNET"],a:0,e:"ARPANET, a US defence research network, began in 1969."},
-{c:"Inventions",q:"Thomas Edison is best known for developing which practical invention?",o:["The radio","The electric light bulb","The aeroplane","The television"],a:1,e:"Edison developed a practical, long-lasting light bulb and the power systems to run it."},
+{c:"Inventions",q:"The internet grew out of which earlier network?",o:["ARPANET","TELNET","USENET","BITNET"],a:0,e:"ARPANET, a US defense research network, began in 1969."},
+{c:"Inventions",q:"Thomas Edison is best known for developing which practical invention?",o:["The radio","The electric light bulb","The airplane","The television"],a:1,e:"Edison developed a practical, long-lasting light bulb and the power systems to run it."},
 /* General knowledge */
 {c:"General Knowledge",q:"What is the fastest land animal?",o:["Lion","Horse","Cheetah","Greyhound"],a:2,e:"A cheetah can reach about 60–70 km/h in short bursts."},
-{c:"General Knowledge",q:"What is the largest mammal in the world?",o:["African elephant","Blue whale","Giraffe","Hippopotamus"],a:1,e:"The blue whale can grow to 30 metres and 180 tonnes."},
+{c:"General Knowledge",q:"What is the largest mammal in the world?",o:["African elephant","Blue whale","Giraffe","Hippopotamus"],a:1,e:"The blue whale can grow to 30 meters and 180 tonnes."},
 {c:"General Knowledge",q:"How many rings appear on the Olympic flag?",o:["4","5","6","7"],a:1,e:"The five rings represent the inhabited continents."},
 {c:"General Knowledge",q:"What is the currency of Japan?",o:["Won","Yuan","Yen","Ringgit"],a:2,e:"Japan's currency is the yen (¥)."},
 {c:"General Knowledge",q:"At the start of a chess game, each player has how many pieces?",o:["12","14","16","18"],a:2,e:"Each player starts with 16 pieces, including 8 pawns."},
@@ -421,7 +421,7 @@ function ratingFor(s){
   if(s >= 8) return "🌟 Excellent — trivia star!";
   if(s >= 6) return "👏 Great job — sharp mind!";
   if(s >= 4) return "👍 Good try — warming up!";
-  return "💪 Keep practising — tomorrow is a new quiz!";
+  return "💪 Keep practicing — tomorrow is a new quiz!";
 }
 
 function finish(){

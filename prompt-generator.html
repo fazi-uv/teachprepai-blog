@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-US">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,7 +7,7 @@
 <meta name="description" content="Free Teacher AI for teachers worldwide: research answers with live sources, plus free makers for lesson plans, quizzes and marking — Common Core to GCSE.">
 <meta name="keywords" content="teacher AI, free research AI tool for teachers, AI tools for teachers, lesson plan generator, Common Core, state standards, marking, KS1, KS2, GCSE, Australian Curriculum, relief teacher, NAPLAN, AI grading tools">
 <link rel="canonical" href="https://teachprepai.site/prompt-generator">
-<link rel="alternate" hreflang="en" href="https://teachprepai.site/prompt-generator">
+<link rel="alternate" hreflang="en-US" href="https://teachprepai.site/prompt-generator">
 <link rel="alternate" hreflang="x-default" href="https://teachprepai.site/prompt-generator">
 <meta property="og:title" content="Teacher AI — Free Research Assistant for Teachers">
 <meta property="og:description" content="Free Teacher AI for teachers worldwide: research answers with live sources, plus free makers for lesson plans, quizzes and marking — Common Core to GCSE.">
@@ -112,7 +112,7 @@ nav.main a:hover,nav.main a.active{color:var(--ink);background:var(--chip);box-s
   <link rel="apple-touch-icon" href="/favicon.png">
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"Teacher AI","url":"https://teachprepai.site/prompt-generator","applicationCategory":"EducationalApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"TeachPrepAI","url":"https://teachprepai.site/"}}
+{"@context":"https://schema.org","@type":"WebApplication", "inLanguage": "en-US","name":"Teacher AI","url":"https://teachprepai.site/prompt-generator","applicationCategory":"EducationalApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"TeachPrepAI","url":"https://teachprepai.site/"}}
 </script>
 </head>
 <body>
@@ -318,7 +318,7 @@ nav.main a:hover,nav.main a.active{color:var(--ink);background:var(--chip);box-s
       format: [
         "Present the rubric as a table.",
         "Use 4 achievement levels as the columns: Excellent, Good, Developing, Beginning.",
-        "Use these criteria as the rows: content and understanding, organisation, accuracy, and presentation/effort (adapt them if the assignment clearly calls for different criteria).",
+        "Use these criteria as the rows: content and understanding, organization, accuracy, and presentation/effort (adapt them if the assignment clearly calls for different criteria).",
         "Write one clear sentence in each cell describing what that level looks like, in language a student can understand.",
         "After the table, add one sentence explaining how you would use the rubric to give feedback."
       ]
@@ -339,14 +339,14 @@ nav.main a:hover,nav.main a.active{color:var(--ink);background:var(--chip);box-s
       format: [
         "Write 3 versions of the comment: (1) positive and celebratory, (2) honest and constructive, (3) worded for a face-to-face parent meeting.",
         "Keep each version under 60 words.",
-        "Be specific about the skill or behaviour \u2014 avoid generic phrases like \u2018works well\u2019 with nothing behind them.",
+        "Be specific about the skill or behavior \u2014 avoid generic phrases like \u2018works well\u2019 with nothing behind them.",
         "Refer to the student as \u2018the student\u2019 throughout \u2014 do not invent a name or gender."
       ]
     },
     activity: {
       task: function(c){ return "Design an engaging classroom activity on \u201C" + c.topic + "\u201D for a " + c.grade + (c.subject ? " " + c.subject : "") + " class."; },
       format: [
-        "Aim: one sentence on what students will learn or practise.",
+        "Aim: one sentence on what students will learn or practice.",
         "Time needed and grouping (individual, pairs or groups) stated up front.",
         "Materials: only things a normal classroom already has, wherever possible.",
         "Step-by-step instructions written so a substitute teacher could run the activity.",
@@ -356,7 +356,7 @@ nav.main a:hover,nav.main a.active{color:var(--ink);background:var(--chip);box-s
     notes: {
       task: function(c){ return "Turn the material pasted at the end of this message into clear study notes on \u201C" + c.topic + "\u201D for a " + c.grade + (c.subject ? " " + c.subject : "") + " student."; },
       format: [
-        "Organise the notes under short headings, with the key ideas as bullet points.",
+        "Organize the notes under short headings, with the key ideas as bullet points.",
         "Define every key term in one simple sentence the first time it appears.",
         "Add one memorable example or analogy for the hardest idea.",
         "End with 5 self-test questions (answers upside-down style at the very end, after a clear separator).",
@@ -386,7 +386,7 @@ nav.main a:hover,nav.main a.active{color:var(--ink);background:var(--chip);box-s
 
     var role;
     if(grade === 'Mixed levels'){
-      role = "You are an experienced teacher of mixed-ability classes" + (subject ? ", specialising in " + subject : "") + ". You write practical classroom resources that real teachers can use with minimal editing.";
+      role = "You are an experienced teacher of mixed-ability classes" + (subject ? ", specializing in " + subject : "") + ". You write practical classroom resources that real teachers can use with minimal editing.";
     } else {
       role = "You are an experienced " + grade + (subject ? " " + subject : "") + " teacher. You write practical classroom resources that real teachers can use with minimal editing.";
     }
