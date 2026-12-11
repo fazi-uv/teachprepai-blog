@@ -30,7 +30,7 @@
   "@context": "https://schema.org",
   "@type": "WebApplication",
   "name": "Daily Quiz Challenge",
-  "url": "https://teachprepai.site/daily-quiz.html",
+  "url": "https://teachprepai.site/daily-quiz",
   "applicationCategory": "GameApplication",
   "operatingSystem": "Any (web browser)",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -137,17 +137,17 @@ nav.main a:hover,nav.main a.active{color:var(--ink);background:var(--chip);box-s
 </head>
 <body>
 <header class="site"><div class="wrap nav">
-  <a class="logo" href="index.html">TeachPrep<em>AI</em><small>AI Tools for Teachers</small></a>
+  <a class="logo" href="/">TeachPrep<em>AI</em><small>AI Tools for Teachers</small></a>
   <nav class="main" aria-label="Main">
-    <a href="index.html">Home</a><a href="index.html#latest">Articles</a><a href="index.html#tools">Top Tools</a><a href="index.html#calculator">Free Calculator</a><a href="prompt-generator.html">Teacher AI</a><a href="daily-quiz.html" class="active">Daily Quiz</a><a href="index.html#markets">By Country</a><a href="index.html#faq">FAQ</a><a href="index.html#contact">Contact</a>
+    <a href="/">Home</a><a href="/#latest">Articles</a><a href="/#tools">Top Tools</a><a href="/#calculator">Free Calculator</a><a href="prompt-generator">Teacher AI</a><a href="daily-quiz" class="active">Daily Quiz</a><a href="/#markets">By Country</a><a href="/#faq">FAQ</a><a href="/#contact">Contact</a>
   </nav>
   <div class="nav-actions">
     <label class="searchbox" aria-label="Search articles"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><input id="searchInput" type="search" placeholder="Search tools, guides…" /></label>
-    <a class="btn btn-primary btn-subscribe" href="prompt-generator.html">Free Teacher AI</a>
+    <a class="btn btn-primary btn-subscribe" href="prompt-generator">Free Teacher AI</a>
     <button class="icon-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
   </div>
 </div>
-<div class="mobile-nav" id="mobileNav"><a href="index.html">Home</a><a href="index.html#latest">Articles</a><a href="index.html#tools">Top Tools</a><a href="index.html#calculator">Calculator</a><a href="prompt-generator.html">Teacher AI</a><a href="daily-quiz.html">Daily Quiz</a><a href="index.html#markets">By Country</a><a href="index.html#faq">FAQ</a><a href="index.html#contact">Contact</a></div>
+<div class="mobile-nav" id="mobileNav"><a href="/">Home</a><a href="/#latest">Articles</a><a href="/#tools">Top Tools</a><a href="/#calculator">Calculator</a><a href="prompt-generator">Teacher AI</a><a href="daily-quiz">Daily Quiz</a><a href="/#markets">By Country</a><a href="/#faq">FAQ</a><a href="/#contact">Contact</a></div>
 </header>
 <div class="wrap">
 <div class="pagehead"><h1>Daily Quiz Challenge</h1>
@@ -205,10 +205,10 @@ nav.main a:hover,nav.main a.active{color:var(--ink);background:var(--chip);box-s
 <div class="faq"><h3>Does everyone get the same questions?</h3><p>Yes — the 10 questions are picked from our question bank using the date, so every visitor plays the identical quiz on the same day. That makes scores fair to compare and share. A new set appears at midnight.</p></div>
 <div class="faq"><h3>Can I use this quiz game in my classroom?</h3><p>Absolutely. Teachers are welcome to project it as a lesson starter or exit-ticket warm-up. The questions are general-knowledge and education-friendly, and each one includes a short explanation you can talk through with the class.</p></div>
 
-<p>Want more free resources? Try our <a href="prompt-generator.html">free Teacher AI tool</a> for lesson plans, quizzes and worksheets, or browse the <a href="index.html#latest">latest teacher guides</a>.</p>
+<p>Want more free resources? Try our <a href="prompt-generator">free Teacher AI tool</a> for lesson plans, quizzes and worksheets, or browse the <a href="/#latest">latest teacher guides</a>.</p>
 
-<footer><p>Free from TeachPrepAI — AI tools for teachers in the USA, UK and Australia. AI output is a starting point: always review, edit and adapt it for your own class before you use it.</p>
-<p><a href="index.html">← Back to TeachPrepAI home</a> · <a href="prompt-generator.html">Free Teacher AI</a> · <a href="daily-quiz.html">Daily Quiz Challenge</a> · <a href="about.html">About</a> · <a href="privacy-policy.html">Privacy Policy</a></p></footer>
+<footer><p>Free from TeachPrepAI — AI tools for teachers worldwide. AI output is a starting point: always review, edit and adapt it for your own class before you use it.</p>
+<p><a href="/">← Back to TeachPrepAI home</a> · <a href="prompt-generator">Free Teacher AI</a> · <a href="daily-quiz">Daily Quiz Challenge</a> · <a href="about">About</a> · <a href="privacy-policy">Privacy Policy</a></p></footer>
 </div>
 
 <script>
@@ -461,7 +461,7 @@ nextBtn.addEventListener('click', function(){
 });
 
 document.getElementById('shareBtn').addEventListener('click', function(){
-  var text = "I scored " + score + "/10 on today's TeachPrepAI Daily Quiz Challenge! Can you beat me? https://teachprepai.site/daily-quiz.html";
+  var text = "I scored " + score + "/10 on today's TeachPrepAI Daily Quiz Challenge! Can you beat me? https://teachprepai.site/daily-quiz";
   var msg = document.getElementById('shareMsg');
   function copied(){ msg.textContent = "Share text copied — paste it anywhere to challenge your friends!"; }
   if(navigator.share){
@@ -484,7 +484,7 @@ refreshStats();
 </script>
 
 <script>
-(function(){var b=document.getElementById('menuBtn'),n=document.getElementById('mobileNav');if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false')});}var s=document.getElementById('searchInput');if(s){s.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();window.location.href='index.html';}});}})();
+(function(){var b=document.getElementById('menuBtn'),n=document.getElementById('mobileNav');if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false')});}var s=document.getElementById('searchInput');if(s){s.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();window.location.href='/';}});}})();
 </script>
 </body>
 </html>
