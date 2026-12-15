@@ -1,0 +1,18 @@
+# TeachPrepAI
+
+> TeachPrepAI publishes honest reviews and step-by-step guides to AI tools for teachers — lesson planning, grading, quizzes, slides and admin — tested for US Common Core, UK GCSE and Australian classrooms. Most tools reviewed offer free plans for individual teachers.
+
+## Key guides
+- [Best AI Tools for Teachers 2026](https://teachprepai.site/): homepage with top picks and teacher AI questions answered.
+- [Best Free AI Tools for US Teachers 2026](https://teachprepai.site/best-free-ai-tools-for-us-teachers-2026): free plans compared, including tools free for verified US K-12 educators.
+- [Best AI Lesson Plan Generators + Free Template 2026](https://teachprepai.site/ai-lesson-plan-generators-free-template-2026): MagicSchool, Brisk Teaching, Eduaide, Diffit and more compared.
+- [MagicSchool AI Review 2026](https://teachprepai.site/magicschool-ai-review-2026): free plan limits, Plus pricing and best tools ranked.
+- [Best AI Grading Tools for Teachers 2026](https://teachprepai.site/best-ai-grading-tools-for-teachers-2026)
+- [Best AI Quiz Makers for Teachers 2026](https://teachprepai.site/best-ai-quiz-makers-generators-teachers-2026)
+- [Brisk vs MagicSchool AI 2026](https://teachprepai.site/brisk-vs-magicschool-ai-2026)
+- [AI Detectors for Teachers 2026](https://teachprepai.site/ai-detectors-for-teachers-2026)
+
+## About
+- [About TeachPrepAI](https://teachprepai.site/about): who the site is for, how tools are reviewed, and how the site earns.
+- [Privacy Policy](https://teachprepai.site/privacy-policy)
+- Sitemap: https://teachprepai.site/sitemap.xml
