@@ -27,7 +27,10 @@ const GONE = new Set([
   "/nidal-hasan-executed-firing-squad-fort-hood-2026",
   "/evolution-of-seo-history-2026",
   "/epstein-files-update-trump-decision-2026",
-  "/how-to-create-muse-ai-account"
+  "/how-to-create-muse-ai-account",
+  "/sara-duterte-convicted-impeachment-removed-2026",
+  "/trump-vetoes-epstein-files-bill-2026",
+  "/luigi-mangione-sentenced-35-years-2026"
 ]);
 
 export async function onRequest(context) {
