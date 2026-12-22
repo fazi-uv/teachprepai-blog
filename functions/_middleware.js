@@ -30,7 +30,8 @@ const GONE = new Set([
   "/how-to-create-muse-ai-account",
   "/sara-duterte-convicted-impeachment-removed-2026",
   "/trump-vetoes-epstein-files-bill-2026",
-  "/luigi-mangione-sentenced-35-years-2026"
+  "/luigi-mangione-sentenced-35-years-2026",
+  "/weather-forecast-snow-storm-christmas-travel-2026"
 ]);
 
 export async function onRequest(context) {
