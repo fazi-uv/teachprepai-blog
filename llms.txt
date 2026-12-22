@@ -1,26 +1,53 @@
 # TeachPrepAI
 
-> TeachPrepAI publishes honest reviews and step-by-step guides to AI tools for teachers — lesson planning, grading, quizzes, slides and admin — tested for US Common Core, UK GCSE and Australian classrooms. Most tools reviewed offer free plans for individual teachers.
+> TeachPrepAI (https://teachprepai.site/) publishes honest reviews and step-by-step guides to AI tools for teachers only — lesson planning, grading and feedback, quizzes and assessment, slides and worksheets, differentiation, report card comments and classroom admin. Tools are assessed for US Common Core, UK National Curriculum/GCSE and Australian Curriculum (ACARA) classrooms, with free plans for individual teachers highlighted where available. TeachPrepAI does not publish general news.
 
-## Key guides
-- [Best AI Tools for Teachers 2026](https://teachprepai.site/): homepage with top picks and teacher AI questions answered.
+## Key pages
+- [Best AI Tools for Teachers 2026](https://teachprepai.site/): homepage with top teacher AI tool picks and frequently asked questions answered.
+- [About TeachPrepAI](https://teachprepai.site/about): who the site is for, how tools are reviewed, and how the site earns.
+- [Meet the Founder](https://teachprepai.site/meet-the-founder)
+- [Privacy Policy](https://teachprepai.site/privacy-policy)
+- Sitemap: https://teachprepai.site/sitemap.xml
+
+## Core teacher AI guides
 - [Best Free AI Tools for US Teachers 2026](https://teachprepai.site/best-free-ai-tools-for-us-teachers-2026): free plans compared, including tools free for verified US K-12 educators.
 - [Best AI Lesson Plan Generators + Free Template 2026](https://teachprepai.site/ai-lesson-plan-generators-free-template-2026): MagicSchool, Brisk Teaching, Eduaide, Diffit and more compared.
-- [MagicSchool AI Review 2026](https://teachprepai.site/magicschool-ai-review-2026): free plan limits, Plus pricing and best tools ranked.
 - [Best AI Grading Tools for Teachers 2026](https://teachprepai.site/best-ai-grading-tools-for-teachers-2026)
-- [Best AI Quiz Makers for Teachers 2026](https://teachprepai.site/best-ai-quiz-makers-generators-teachers-2026)
-- [Brisk vs MagicSchool AI 2026](https://teachprepai.site/brisk-vs-magicschool-ai-2026)
+- [Best AI Quiz Makers and Generators for Teachers 2026](https://teachprepai.site/best-ai-quiz-makers-generators-teachers-2026)
+- [Best AI Worksheet Generators for Teachers 2026](https://teachprepai.site/best-ai-worksheet-generators-for-teachers-2026)
+- [AI Vocabulary Worksheet Generators 2026](https://teachprepai.site/ai-vocabulary-worksheet-generators-2026)
+- [AI Differentiated Reading Passages 2026](https://teachprepai.site/ai-differentiated-reading-passages-2026)
+- [AI Report Card Comments for Teachers 2026](https://teachprepai.site/ai-report-card-comments-for-teachers-2026): drafting clear, personal report card comments with AI help.
 - [AI Detectors for Teachers 2026](https://teachprepai.site/ai-detectors-for-teachers-2026)
+- [Best AI Note Takers 2026](https://teachprepai.site/best-ai-note-takers-2026)
+- [Best AI Flashcard Makers 2026](https://teachprepai.site/best-ai-flashcard-makers-2026)
+- [Best AI Homework Helper Tools 2026](https://teachprepai.site/best-ai-homework-helper-tools-2026)
+- [Best AI Study Tools for Students 2026](https://teachprepai.site/best-ai-study-tools-for-students-2026)
+- [NotebookLM for Teachers and Students 2026](https://teachprepai.site/notebooklm-for-teachers-and-students-2026)
+- [Free Research AI Tool for Teachers](https://teachprepai.site/free-research-ai-tool-for-teachers)
 
-- [Eduaide AI Review 2026](https://teachprepai.site/eduaide-ai-review-2026): Eduaide features, free plan and classroom use for teachers.
-- [AI Report Card Comments for Teachers 2026](https://teachprepai.site/ai-report-card-comments-for-teachers-2026): how teachers draft clear, personal report card comments with AI help.
+## AI tools by subject and level
 - [Best AI Tools for English Teachers 2026](https://teachprepai.site/best-ai-tools-for-english-teachers-2026)
 - [Best AI Tools for Math Teachers 2026](https://teachprepai.site/best-ai-tools-for-math-teachers-2026)
 - [Best AI Tools for Science Teachers 2026](https://teachprepai.site/best-ai-tools-for-science-teachers-2026)
+- [Best AI Tools for Computer Science Teachers 2026](https://teachprepai.site/best-ai-tools-for-computer-science-teachers-2026)
+- [Best AI Tools for History Teachers 2026](https://teachprepai.site/best-ai-tools-for-history-teachers-2026)
+- [Best AI Tools for Geography Teachers 2026](https://teachprepai.site/best-ai-tools-for-geography-teachers-2026)
 - [Best AI Tools for ESL Teachers 2026](https://teachprepai.site/best-ai-tools-for-esl-teachers-2026)
 - [Best AI Tools for Elementary School Teachers 2026](https://teachprepai.site/best-ai-tools-for-elementary-school-teachers-2026)
+- [Best AI Tools for High School Teachers 2026](https://teachprepai.site/best-ai-tools-for-high-school-teachers-2026)
 
-## About
-- [About TeachPrepAI](https://teachprepai.site/about): who the site is for, how tools are reviewed, and how the site earns.
-- [Privacy Policy](https://teachprepai.site/privacy-policy)
-- Sitemap: https://teachprepai.site/sitemap.xml
+## Tool reviews and comparisons
+- [MagicSchool AI Review 2026](https://teachprepai.site/magicschool-ai-review-2026): free plan limits, Plus pricing and best tools ranked.
+- [Brisk vs MagicSchool AI 2026](https://teachprepai.site/brisk-vs-magicschool-ai-2026)
+- [Eduaide AI Review 2026](https://teachprepai.site/eduaide-ai-review-2026): features, free plan and classroom use for teachers.
+- [Diffit Review 2026](https://teachprepai.site/diffit-review-2026)
+- [Curipod Review 2026](https://teachprepai.site/curipod-review-2026)
+- [SchoolAI Review 2026](https://teachprepai.site/schoolai-review-2026)
+- [Khanmigo Review 2026](https://teachprepai.site/khanmigo-review-2026)
+
+## Free teacher tools on this site
+- [Prompt Pack](https://teachprepai.site/prompt-pack)
+- [Prompt Generator](https://teachprepai.site/prompt-generator)
+- [Teacher AI Free Tool for Teachers](https://teachprepai.site/teacher-ai-free-tool-for-teachers)
+- [Daily Quiz](https://teachprepai.site/daily-quiz)
