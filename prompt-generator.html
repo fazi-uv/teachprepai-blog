@@ -130,32 +130,10 @@ nav.main a:hover,nav.main a.active{color:var(--ink);background:var(--chip);box-s
 <main>
 <div class="wrap">
 <div class="pagehead"><h1>Free AI Prompt Generator for Teachers</h1>
-<p class="sub">Build copy-ready instructions for lesson plans, quizzes, worksheets, feedback and emails. Paste them into your preferred AI assistant and review the result. You can also try the research assistant below when the service is available. <a href="#promptBuilder">Jump to the free prompt builder</a>. No sign-up for the prompt builder.</p></div>
+<p class="sub">Build copy-ready instructions for lesson plans, quizzes, worksheets, feedback and emails. Paste them into your preferred AI assistant and review the result. You can also try the <a href="#researchAssistant">research assistant</a> below when the service is available. No sign-up for the prompt builder.</p></div>
 
 <div class="note"><b>Stay safe:</b> never paste student names or identifiable student work into a free chatbot account — check your school's policy first.</div>
 
-
-<h2 style="margin-top:26px">Teacher Research Assistant</h2>
-<div class="tool research" id="researchTool">
-  <p class="r-intro">Ask about teaching strategies, curriculum facts or concepts. The research assistant is designed to find web sources and summarize them, but AI summaries can be incomplete or inaccurate. Open the original references and check claims before using them in class.</p>
-  <p class="quota" id="quotaLine">Checking your free searches…</p>
-  <div class="field" style="margin-bottom:10px">
-    <label>Try an example</label>
-    <div class="chips" id="researchChips" style="margin-bottom:6px">
-      <button type="button" class="chip" data-q="What does research say about spaced practice and revision for secondary school students?">What does research say about spaced practice?</button>
-      <button type="button" class="chip" data-q="What are the key findings of recent studies on phonics instruction for early readers?">Phonics research for early readers</button>
-      <button type="button" class="chip" data-q="How much homework is appropriate for primary school children, according to research?">Homework in primary school</button>
-    </div>
-  </div>
-  <div class="chatlog" id="chatLog" aria-live="polite">
-    <div class="msg bot"><p>Hello! Ask me a research question and I will look it up live and show you my sources.</p></div>
-  </div>
-  <form id="askForm" class="askrow">
-    <input id="askInput" type="text" placeholder="e.g. What does research say about retrieval practice in maths?" autocomplete="off" maxlength="600" aria-label="Your research question">
-    <button type="submit" class="genbtn askbtn" id="askBtn">Search &amp; Answer</button>
-  </form>
-  <p class="hint" style="color:var(--muted);font-size:13px;margin-top:10px">Research questions and a randomly generated device identifier are sent to the research service. Do not enter personal or student data. <a href="/privacy-policy">Read the privacy policy</a>.</p>
-</div>
 
 <h2 id="promptBuilder">Build a classroom resource prompt</h2>
 <p style="margin:0 0 6px">Tell it what you need, and this free tool writes you a ready-to-paste set of instructions for ChatGPT, Claude or any AI chatbot — with the class context, structure and output format already built in. The prompt builder creates its text in your browser without submitting its form details to our research service. Pasting the prompt into another AI tool sends it to that provider.</p>
@@ -248,6 +226,28 @@ nav.main a:hover,nav.main a.active{color:var(--ink);background:var(--chip);box-s
 <p>Before printing, solve the questions yourself, check that the answer key matches the questions, and ensure examples fit the level you teach. The generator creates instructions, not finished worksheets or answers. For more classroom ideas, see our <a href="/best-ai-quiz-makers-generators-teachers-2026">quiz maker comparison</a>, <a href="/ai-lesson-plan-generators-free-template-2026">lesson planning guide</a> and <a href="/best-ai-worksheet-generators-for-teachers-2026">worksheet generator guide</a>.</p>
 <h2>Want ready-made resources instead?</h2>
 <p>Our <a href="prompt-pack">free Starter Pack of 25 copy-paste templates for teachers</a> covers lesson planning, grading, parent emails, differentiation and admin — no form to fill in.</p>
+
+<h2 id="researchAssistant">Optional: Teacher Research Assistant</h2>
+<div class="tool research" id="researchTool">
+  <p class="r-intro">Ask about teaching strategies, curriculum facts or concepts. The research assistant is designed to find web sources and summarize them, but AI summaries can be incomplete or inaccurate. Open the original references and check claims before using them in class.</p>
+  <p class="quota" id="quotaLine">Checking your free searches…</p>
+  <div class="field" style="margin-bottom:10px">
+    <label>Try an example</label>
+    <div class="chips" id="researchChips" style="margin-bottom:6px">
+      <button type="button" class="chip" data-q="What does research say about spaced practice and revision for secondary school students?">What does research say about spaced practice?</button>
+      <button type="button" class="chip" data-q="What are the key findings of recent studies on phonics instruction for early readers?">Phonics research for early readers</button>
+      <button type="button" class="chip" data-q="How much homework is appropriate for primary school children, according to research?">Homework in primary school</button>
+    </div>
+  </div>
+  <div class="chatlog" id="chatLog" aria-live="polite">
+    <div class="msg bot"><p>Hello! Ask me a research question and I will look it up live and show you my sources.</p></div>
+  </div>
+  <form id="askForm" class="askrow">
+    <input id="askInput" type="text" placeholder="e.g. What does research say about retrieval practice in maths?" autocomplete="off" maxlength="600" aria-label="Your research question">
+    <button type="submit" class="genbtn askbtn" id="askBtn">Search &amp; Answer</button>
+  </form>
+  <p class="hint" style="color:var(--muted);font-size:13px;margin-top:10px">Research questions and a randomly generated device identifier are sent to the research service. Do not enter personal or student data. <a href="/privacy-policy">Read the privacy policy</a>.</p>
+</div>
 
 </main>
 <footer><p>Free from TeachPrepAI — AI tools for teachers worldwide. AI output is a starting point: always review, edit and adapt it for your own class before you use it.</p>
