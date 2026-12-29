@@ -235,6 +235,7 @@ figure.article-fig figcaption{font-size:.85rem;color:var(--muted);margin:-12px 0
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/favicon.png">
+<link rel="stylesheet" href="/article-accessibility.css">
 </head>
 <body>
 <header class="site"><div class="wrap nav">
@@ -245,7 +246,8 @@ figure.article-fig figcaption{font-size:.85rem;color:var(--muted);margin:-12px 0
   <div class="nav-actions">
     <a class="btn btn-primary btn-subscribe" href="/prompt-generator">Free Teacher AI</a>
   </div>
-</div></header>
+</div><details class="article-mobile-menu"><summary>Menu</summary><nav aria-label="Mobile navigation"><a href="/">Home</a><a href="/#latest">Teacher guides</a><a href="/#tools">Top tools</a><a href="/prompt-generator">AI prompt generator</a><a href="/daily-quiz">Daily quiz</a><a href="/#calculator">Time-saved calculator</a><a href="/prompt-pack">Free prompts</a><a href="/about">About</a><a href="/privacy-policy">Privacy</a><a href="/#contact">Contact</a></nav></details>
+</header>
 
 <main class="wrap article-page">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <a href="/#latest">Teacher Guides</a> <span>›</span> <span>Common Core Aligned AI Tools for Teachers 2026</span></nav>
@@ -259,14 +261,14 @@ figure.article-fig figcaption{font-size:.85rem;color:var(--muted);margin:-12px 0
 <div class="keybox"><b>The short answer</b><p><b>Best all-round:</b> MagicSchool AI — 80+ teacher tools free, standards built into the generators, Plus $8.33/mo billed annually. <b>Best value paid:</b> Eduaide Pro at $49.99/year for standards-tagged worksheets and assessments. <b>Best free specialists:</b> Khanmigo ($0 for teachers) for planning tied to Khan Academy content, and Diffit Basic for leveled reading. Start free; pay only for the limit you actually hit.</p></div>
 
 <h2>Common Core aligned AI tools at a glance</h2>
-<table class="picktable"><thead><tr><th>Tool</th><th>Best for</th><th>Standards handling</th><th>Free plan</th><th>Paid from</th></tr></thead><tbody>
+<div class="article-table-scroll" tabindex="0" role="region" aria-label="Comparison table"><table class="picktable"><thead><tr><th>Tool</th><th>Best for</th><th>Standards handling</th><th>Free plan</th><th>Paid from</th></tr></thead><tbody>
 <tr><td>MagicSchool AI</td><td>All-round planning, rubrics, quizzes</td><td>Standard picker in generators; US state standards supported</td><td>80+ tools, 20 generations/week</td><td>$8.33/mo billed annually ($12.99 monthly)</td></tr>
 <tr><td>Eduaide</td><td>Worksheets, assessments, print-ready resources</td><td>50+ jurisdictions incl. Common Core, TEKS, NGSS; 1 standard/resource free, 5 on Pro</td><td>8 resources/month (24 credits)</td><td>$5.99/mo or $49.99/year</td></tr>
 <tr><td>Diffit</td><td>Leveled ELA reading passages</td><td>Create from a standard; full standards alignment on Premium</td><td>Basic free, PDF/print, 90-day history</td><td>$14.99/mo or $149.99/year</td></tr>
 <tr><td>Khanmigo</td><td>Math and ELA planning on Khan content</td><td>Standards-aligned planning tied to Khan Academy library</td><td>$0 for teachers</td><td>Learners $4/mo; districts quoted</td></tr>
 <tr><td>Brisk Teaching</td><td>Feedback and creation inside Google Docs</td><td>Standards alignment on school/district plans</td><td>Free, 20+ tools</td><td>School plans custom</td></tr>
 <tr><td>ChatGPT for Teachers</td><td>Flexible drafting and rewriting</td><td>No standards picker — paste the standard text yourself</td><td>Free for verified US K-12 staff through June 2028</td><td>Free through June 2028</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>One pattern runs through the table: the free plan usually gives you the generator, while the paid plan sells volume, exports or the standards layer itself. That is why the right question is not "which tool is aligned?" but "where does alignment sit in this tool's pricing, and how will I verify it?"</p>
 
 <h2>What "Common Core aligned" should actually mean</h2>
@@ -339,6 +341,7 @@ figure.article-fig figcaption{font-size:.85rem;color:var(--muted);margin:-12px 0
   <div><b style="color:var(--ink)">TeachPrepAI</b> — AI Tools for Teachers<br>Honest reviews &amp; guides for busy teachers and students. Some links are affiliate links.</div>
   <nav aria-label="Footer"><a href="/#latest">Reviews</a><a href="/#tools">Top Tools</a><a href="/#calculator">Calculator</a><a href="/#faq">FAQ</a><a href="/#contact">Contact</a><a href="/about">About</a><a href="/privacy-policy">Privacy Policy</a></nav>
 </div><nav class="wrap" aria-label="Key guides" style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;padding-top:14px"><span><b>Key guides:</b></span><a href="/best-free-ai-tools-for-us-teachers-2026">Best Free AI Tools for US Teachers</a><a href="/ai-lesson-plan-generators-free-template-2026">AI Lesson Plan Generators</a><a href="/magicschool-ai-review-2026">MagicSchool AI Review</a><a href="/ai-detectors-for-teachers-2026">AI Detectors for Teachers</a><a href="/best-ai-quiz-makers-generators-teachers-2026">Best AI Quiz Makers</a></nav></footer>
-<script>document.querySelectorAll(".faq-q").forEach(function(b){b.addEventListener("click",function(){b.parentElement.classList.toggle("open")})});</script>
+
+<script src="/article-accessibility.js" defer></script>
 </body>
 </html>
