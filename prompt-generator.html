@@ -523,7 +523,7 @@ nav.main a:hover,nav.main a.active{color:var(--ink);background:var(--chip);box-s
     quotaLine.textContent = 'You have ' + left + ' of ' + (limit || 100) + ' free research searches left this month.';
   }
   function notReady(){
-    quotaLine.textContent = 'Research is currently unavailable. You can still use the prompt builder below; reload the page to try research again.';
+    quotaLine.textContent = 'Research is currently unavailable. You can still use the prompt builder on this page; reload to retry research.';
     btn.disabled = true; input.disabled = true;
   }
 
