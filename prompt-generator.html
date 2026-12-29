@@ -3,20 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Teacher AI — Free Research Assistant for Teachers</title>
-<meta name="description" content="Free Teacher AI for teachers worldwide: research answers with live sources, plus free makers for lesson plans, quizzes and marking — Common Core to GCSE.">
+<title>Free AI Prompt Generator for Teachers | TeachPrepAI</title>
+<meta name="description" content="Create copy-ready AI prompts for lesson plans, quizzes, worksheets, rubrics and feedback. Free teacher prompt builder, plus a research assistant with sources.">
 <meta name="keywords" content="teacher AI, free research AI tool for teachers, AI tools for teachers, lesson plan generator, Common Core, state standards, marking, KS1, KS2, GCSE, Australian Curriculum, relief teacher, NAPLAN, AI grading tools">
 <link rel="canonical" href="https://teachprepai.site/prompt-generator">
 <link rel="alternate" hreflang="en-US" href="https://teachprepai.site/prompt-generator">
 <link rel="alternate" hreflang="x-default" href="https://teachprepai.site/prompt-generator">
-<meta property="og:title" content="Teacher AI — Free Research Assistant for Teachers">
-<meta property="og:description" content="Free Teacher AI for teachers worldwide: research answers with live sources, plus free makers for lesson plans, quizzes and marking — Common Core to GCSE.">
+<meta property="og:title" content="Free AI Prompt Generator for Teachers | TeachPrepAI">
+<meta property="og:description" content="Create copy-ready AI prompts for lesson plans, quizzes, worksheets, rubrics and feedback. Free teacher prompt builder, plus a research assistant with sources.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://teachprepai.site/prompt-generator">
 <meta property="og:image" content="https://teachprepai.site/hero-teacher-workspace.webp">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Teacher AI — Free Research Assistant &amp; Resource Maker | TeachPrepAI">
-<meta name="twitter:description" content="Free Teacher AI for teachers worldwide: research answers with live sources, plus free makers for lesson plans, quizzes and marking — Common Core to GCSE.">
+<meta name="twitter:title" content="Free AI Prompt Generator for Teachers | TeachPrepAI">
+<meta name="twitter:description" content="Create copy-ready AI prompts for lesson plans, quizzes, worksheets, rubrics and feedback. Free teacher prompt builder, plus a research assistant with sources.">
 <meta name="twitter:image" content="https://teachprepai.site/hero-teacher-workspace.webp">
 <style>
 :root{--bg:#F7F8F4;--surface:#FFFFFF;--surface2:#EFF3EC;--ink:#101613;--muted:#51645A;--line:#DFE6DC;--accent:#0B6E5A;--accent-deep:#084C3E;--accent-soft:#DFF0E9}
@@ -111,9 +111,7 @@ nav.main a:hover,nav.main a.active{color:var(--ink);background:var(--chip);box-s
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/favicon.png">
 
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication", "inLanguage": "en-US","name":"Teacher AI","url":"https://teachprepai.site/prompt-generator","applicationCategory":"EducationalApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"TeachPrepAI","url":"https://teachprepai.site/"}}
-</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","inLanguage":"en-US","name":"TeachPrepAI Teacher AI Prompt Generator","url":"https://teachprepai.site/prompt-generator","applicationCategory":"EducationalApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"TeachPrepAI","url":"https://teachprepai.site/"},"description":"Create copy-ready AI prompts for lesson plans, quizzes, worksheets, rubrics and feedback. Free teacher prompt builder, plus a research assistant with sources."}</script>
 </head>
 <body>
 <header class="site"><div class="wrap nav">
@@ -131,36 +129,14 @@ nav.main a:hover,nav.main a.active{color:var(--ink);background:var(--chip);box-s
 </header>
 <main>
 <div class="wrap">
-<div class="pagehead"><h1>Teacher AI</h1>
-<p class="sub">Ask a question and the Research Assistant looks it up on the live web first, then answers only from what it found — with every source listed so you can check it yourself. Scroll down and the free resource maker still builds lesson plans, quizzes, feedback and emails in seconds. No sign-up.</p></div>
+<div class="pagehead"><h1>Free AI Prompt Generator for Teachers</h1>
+<p class="sub">Build copy-ready instructions for lesson plans, quizzes, worksheets, feedback and emails. Paste them into your preferred AI assistant and review the result. You can also try the <a href="#researchAssistant">research assistant</a> below when the service is available. No sign-up for the prompt builder.</p></div>
 
 <div class="note"><b>Stay safe:</b> never paste student names or identifiable student work into a free chatbot account — check your school's policy first.</div>
 
 
-<h2 style="margin-top:26px">Teacher Research Assistant</h2>
-<div class="tool research" id="researchTool">
-  <p class="r-intro">Ask anything for your teaching research — what studies say about a strategy, a curriculum fact, a date in history, how a concept is explained. The assistant <b>searches the live web first</b>, answers only from what it finds, and lists its sources under every answer. If it cannot find a reliable source, it tells you instead of guessing.</p>
-  <p class="quota" id="quotaLine">Checking your free searches…</p>
-  <div class="field" style="margin-bottom:10px">
-    <label>Try an example</label>
-    <div class="chips" id="researchChips" style="margin-bottom:6px">
-      <button type="button" class="chip" data-q="What does research say about spaced practice and revision for secondary school students?">What does research say about spaced practice?</button>
-      <button type="button" class="chip" data-q="What are the key findings of recent studies on phonics instruction for early readers?">Phonics research for early readers</button>
-      <button type="button" class="chip" data-q="How much homework is appropriate for primary school children, according to research?">Homework in primary school</button>
-    </div>
-  </div>
-  <div class="chatlog" id="chatLog" aria-live="polite">
-    <div class="msg bot"><p>Hello! Ask me a research question and I will look it up live and show you my sources.</p></div>
-  </div>
-  <form id="askForm" class="askrow">
-    <input id="askInput" type="text" placeholder="e.g. What does research say about retrieval practice in maths?" autocomplete="off" maxlength="600" aria-label="Your research question">
-    <button type="submit" class="genbtn askbtn" id="askBtn">Search &amp; Answer</button>
-  </form>
-  <p class="hint" style="color:var(--muted);font-size:13px;margin-top:10px">Every answer comes from live web sources and lists its references. For anything important, open a source and check the fact there before using it in class.</p>
-</div>
-
-<h2>Make a classroom resource</h2>
-<p style="margin:0 0 6px">Tell it what you need, and this free tool writes you a ready-to-paste set of instructions for ChatGPT, Claude or any AI chatbot — with the class context, structure and output format already built in. Nothing leaves your browser.</p>
+<h2 id="promptBuilder">Build a classroom resource prompt</h2>
+<p style="margin:0 0 6px">Tell it what you need, and this free tool writes you a ready-to-paste set of instructions for ChatGPT, Claude or any AI chatbot — with the class context, structure and output format already built in. The prompt builder creates its text in your browser without submitting its form details to our research service. Pasting the prompt into another AI tool sends it to that provider.</p>
 
 <div class="tool">
   <div class="field">
@@ -222,16 +198,16 @@ nav.main a:hover,nav.main a.active{color:var(--ink);background:var(--chip);box-s
     <div class="field">
       <label for="details">Extra details <span style="font-weight:400;color:var(--muted)">(optional)</span></label>
       <textarea id="details" rows="3" placeholder="e.g. 10 questions, medium difficulty, friendly tone, 45-minute lesson, Common Core / GCSE / Australian Curriculum…"></textarea>
-      <p class="hint">Number of questions, difficulty, tone, length or curriculum — anything specific goes here and is added to your resource word for word.</p>
+      <p class="hint">Number of questions, difficulty, tone, length or curriculum — anything specific goes here and is added to your prompt word for word.</p>
     </div>
-    <button type="submit" class="genbtn">Make My Resource</button>
+    <button type="submit" class="genbtn">Generate prompt</button>
   </form>
 
   <div class="outwrap" id="outwrap">
-    <label for="output">Your Resource</label>
+    <label for="output">Your AI prompt</label>
     <textarea id="output" rows="14" readonly></textarea>
     <div class="outbtns">
-      <button type="button" class="copy" id="copyBtn">Copy My Resource</button>
+      <button type="button" class="copy" id="copyBtn">Copy prompt</button>
       <button type="button" class="again" id="againBtn">Tweak the details ↑</button>
     </div>
     <p class="hint" style="color:var(--muted);font-size:13px">Paste it into ChatGPT, Claude or your school's AI tool, then review and adapt the output for your class before you use it.</p>
@@ -245,8 +221,33 @@ nav.main a:hover,nav.main a.active{color:var(--ink);background:var(--chip);box-s
   <li><b>Copy and paste</b> — the builder adds a clear role, the task, an output format and classroom-safe constraints, so you get a structured answer instead of a generic one.</li>
 </ol>
 
+<h2>Example: build a Grade 5 fractions quiz</h2>
+<p>Choose Quiz / MCQ Generator, enter Maths and Grade / Year 5, then enter comparing fractions as the topic. Add “six questions, include an answer key and explain two common mistakes” in Extra details. Generate the prompt and paste it into an AI assistant approved by your school.</p>
+<p>Before printing, solve the questions yourself, check that the answer key matches the questions, and ensure examples fit the level you teach. The generator creates instructions, not finished worksheets or answers. For more classroom ideas, see our <a href="/best-ai-quiz-makers-generators-teachers-2026">quiz maker comparison</a>, <a href="/ai-lesson-plan-generators-free-template-2026">lesson planning guide</a> and <a href="/best-ai-worksheet-generators-for-teachers-2026">worksheet generator guide</a>.</p>
 <h2>Want ready-made resources instead?</h2>
 <p>Our <a href="prompt-pack">free Starter Pack of 25 copy-paste templates for teachers</a> covers lesson planning, grading, parent emails, differentiation and admin — no form to fill in.</p>
+
+<h2 id="researchAssistant">Optional: Teacher Research Assistant</h2>
+<div class="tool research" id="researchTool">
+  <p class="r-intro">Ask about teaching strategies, curriculum facts or concepts. The research assistant is designed to find web sources and summarize them, but AI summaries can be incomplete or inaccurate. Open the original references and check claims before using them in class.</p>
+  <p class="quota" id="quotaLine">Checking your free searches…</p>
+  <div class="field" style="margin-bottom:10px">
+    <label>Try an example</label>
+    <div class="chips" id="researchChips" style="margin-bottom:6px">
+      <button type="button" class="chip" data-q="What does research say about spaced practice and revision for secondary school students?">What does research say about spaced practice?</button>
+      <button type="button" class="chip" data-q="What are the key findings of recent studies on phonics instruction for early readers?">Phonics research for early readers</button>
+      <button type="button" class="chip" data-q="How much homework is appropriate for primary school children, according to research?">Homework in primary school</button>
+    </div>
+  </div>
+  <div class="chatlog" id="chatLog" aria-live="polite">
+    <div class="msg bot"><p>Hello! Ask me a research question and I will look it up live and show you my sources.</p></div>
+  </div>
+  <form id="askForm" class="askrow">
+    <input id="askInput" type="text" placeholder="e.g. What does research say about retrieval practice in maths?" autocomplete="off" maxlength="600" aria-label="Your research question">
+    <button type="submit" class="genbtn askbtn" id="askBtn">Search &amp; Answer</button>
+  </form>
+  <p class="hint" style="color:var(--muted);font-size:13px;margin-top:10px">Research questions and a randomly generated device identifier are sent to the research service. Do not enter personal or student data. <a href="/privacy-policy">Read the privacy policy</a>.</p>
+</div>
 
 </main>
 <footer><p>Free from TeachPrepAI — AI tools for teachers worldwide. AI output is a starting point: always review, edit and adapt it for your own class before you use it.</p>
@@ -522,7 +523,7 @@ nav.main a:hover,nav.main a.active{color:var(--ink);background:var(--chip);box-s
     quotaLine.textContent = 'You have ' + left + ' of ' + (limit || 100) + ' free research searches left this month.';
   }
   function notReady(){
-    quotaLine.textContent = 'The Research Assistant is being switched on — please check back very soon.';
+    quotaLine.textContent = 'Research is currently unavailable. You can still use the prompt builder on this page; reload to retry research.';
     btn.disabled = true; input.disabled = true;
   }
 
@@ -559,8 +560,10 @@ nav.main a:hover,nav.main a.active{color:var(--ink);background:var(--chip);box-s
         html += fmt(d.answer || '');
         if(d.sources && d.sources.length){
           html += '<div class="sources"><b>Sources</b><ol>' + d.sources.map(function(s){
-            var dom = domainOf(s.url);
-            return '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.title || s.url) + '</a>' +
+            var parsed; try { parsed = new URL(s.url); } catch(e) { return ''; }
+            if (parsed.protocol !== 'https:' && parsed.protocol !== 'http:') return '';
+            var dom = domainOf(parsed.href);
+            return '<li><a href="' + esc(parsed.href) + '" target="_blank" rel="noopener">' + esc(s.title || s.url) + '</a>' +
               (dom ? ' <span class="dom">(' + esc(dom) + ')</span>' : '') + '</li>';
           }).join('') + '</ol></div>';
         }

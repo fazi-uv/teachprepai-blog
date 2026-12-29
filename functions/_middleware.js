@@ -18,6 +18,8 @@ const GONE = new Set([
   "/houthi-missile-riyadh-kingdom-tower-2026",
   "/nvidia-chips-indictment-megaspeed-china-2026",
   "/free-christmas-gifts-2026",
+  "/epstein-files-bill-explained-2026",
+  "/princeton-student-ice-release-explained-2026",
   "/ocasio-cortez-senate-run-2028",
   "/afd-saxony-anhalt-siegmund-premier-2026",
   "/qatar-lng-tanker-umm-slal-strait-of-hormuz-2026",
@@ -43,6 +45,11 @@ export async function onRequest(context) {
       "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><title>Page removed | TeachPrepAI</title><meta name=\"robots\" content=\"noindex\"></head><body style=\"font-family:system-ui,sans-serif;max-width:640px;margin:80px auto;padding:0 20px;text-align:center\"><h1>This page has been removed</h1><p>TeachPrepAI now publishes teacher guides only.</p><p><a href=\"/\">Go to TeachPrepAI homepage</a></p></body></html>",
       { status: 410, headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "public, max-age=3600" } }
     );
+  }
+  if (url.hostname === "www.teachprepai.site") {
+    url.hostname = "teachprepai.site";
+    url.protocol = "https:";
+    return Response.redirect(url.toString(), 301);
   }
   return context.next();
 }
